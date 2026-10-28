@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Genus classification of tropical forage legumes from UAV multispectral imagery and field NIRS"
+version: 2.0.0
+date-released: 2026-10-28
+license: MIT
+repository-code: "https://github.com/madiazma/forage-legume-uav-nirs-genus"
+authors:
+  - family-names: Diaz Manjarres
+    given-names: Manuel Alejandro
+    affiliation: "Universidad Nacional de Colombia, Sede Bogotá"
+    orcid: "https://orcid.org/0009-0000-8909-0994"
+  - family-names: González Guzmán
+    given-names: Juan José
+    affiliation: "International Center for Tropical Agriculture (CIAT)"
+    orcid: "https://orcid.org/0000-0002-7643-3430"
+  - family-names: Ramírez Gil
+    given-names: Joaquín Guillermo
+    affiliation: "Universidad Nacional de Colombia, Sede Bogotá"
+    orcid: "https://orcid.org/0000-0002-0162-3598"
+keywords:
+  - UAV
+  - NIRS
+  - forage legumes
+  - germplasm
+  - genus classification
+  - PLS-DA

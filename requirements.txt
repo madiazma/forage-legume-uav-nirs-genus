@@ -1,0 +1,15 @@
+# Analysis (analisis_genero, scripts 00 and 40-62). Versions used for the article.
+numpy==2.5.0
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+statsmodels==0.14.6
+patsy==1.0.2
+joblib==1.5.3
+matplotlib==3.11.0
+openpyxl==3.1.5
+
+# Feature extraction from orthomosaics (scripts/extraction/05; needs the raw imagery, not included)
+rasterio==1.5.0
+geopandas==1.1.4
+scikit-image==0.26.0

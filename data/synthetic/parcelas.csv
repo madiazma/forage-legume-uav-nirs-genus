@@ -1,0 +1,694 @@
+plot_no,accesion,genero,especie,replica,surco,celda,tipo_planta,habito,fecha_siembra,fecha_floracion,dias_floracion,fecha_muestreo,estado,muestra_nirs
+S25-20,1001,Canavalia,sp.,1,25,20,Climber,Indeterminate twining,2024-06-17,2024-09-06,81.0,2024-09-16,Alive,1
+S12-16,1001,Canavalia,sp.,2,12,16,Climber,Indeterminate twining,2024-06-17,2024-08-21,65.0,2024-09-16,Alive,1
+S13-13,1001,Canavalia,sp.,3,13,13,Climber,Indeterminate twining,2024-06-17,2024-08-16,60.0,2024-09-16,Alive,1
+S11-12,1002,Chamaecrista,rotundifolia,1,11,12,Herbaceous,Semi-erect,2024-07-01,2024-08-20,50.0,2024-09-04,Alive,1
+S25-19,1002,Chamaecrista,rotundifolia,2,25,19,Herbaceous,Semi-erect,2024-07-01,2024-08-08,38.0,2024-09-04,Alive,1
+S31-16,1002,Chamaecrista,rotundifolia,3,31,16,Herbaceous,Semi-erect,2024-07-01,2024-09-05,66.0,2024-09-04,Alive,1
+S12-18,1003,Dioclea,sericea,1,12,18,Climber,Determinate twining,2024-06-17,2024-12-18,184.0,2025-03-10,Alive,1
+S31-2,1003,Dioclea,sericea,2,31,2,Climber,Determinate twining,2024-06-17,2024-12-22,188.0,2025-03-10,Alive,1
+S14-13,1003,Dioclea,sericea,3,14,13,Climber,Determinate twining,2024-06-17,2024-12-18,184.0,2025-03-10,Alive,1
+S27-20,1004,Lablab,purpureus,1,27,20,Climber,Indeterminate twining,2024-06-17,2024-11-04,140.0,2025-02-07,Alive,1
+S25-11,1004,Lablab,purpureus,2,25,11,Climber,Indeterminate twining,2024-06-17,2024-11-06,142.0,2025-02-07,Alive,1
+S19-37,1004,Lablab,purpureus,3,19,37,Climber,Indeterminate twining,2024-06-17,2024-11-01,137.0,2025-02-07,Alive,1
+S9-13,1005,Dioclea,holtiana,1,9,13,Climber,Determinate twining,2024-06-17,2025-02-09,237.0,2025-03-10,Alive,1
+S22-1,1005,Dioclea,holtiana,2,22,1,Climber,Determinate twining,2024-06-17,2025-01-15,212.0,2025-03-10,Alive,1
+S22-3,1005,Dioclea,holtiana,3,22,3,Climber,Determinate twining,2024-06-17,2025-01-18,215.0,2025-03-10,Alive,1
+S9-14,1006,Centrosema,brasilianum,1,9,14,Climber,Indeterminate twining,2024-06-17,2024-07-19,32.0,2024-10-07,Alive,1
+S8-4,1006,Centrosema,brasilianum,2,8,4,Climber,Indeterminate twining,2024-06-17,2024-07-19,32.0,2024-10-07,Alive,1
+S27-4,1006,Centrosema,brasilianum,3,27,4,Climber,Indeterminate twining,2024-06-17,2024-08-02,46.0,2024-10-07,Alive,1
+S27-12,1007,Indigofera,suffruticosa,1,27,12,Herbaceous,Semi-erect,2024-07-01,2024-08-11,41.0,2024-10-07,Alive,1
+S21-9,1007,Indigofera,suffruticosa,2,21,9,Herbaceous,Semi-erect,2024-07-01,2024-08-15,45.0,2024-10-07,Alive,1
+S19-2,1007,Indigofera,suffruticosa,3,19,2,Herbaceous,Semi-erect,2024-07-01,2024-08-26,56.0,2024-10-07,Alive,1
+S25-37,1008,Indigofera,suffruticosa,1,25,37,Herbaceous,Semi-erect,2024-07-01,2024-09-04,65.0,2024-10-07,Alive,1
+S35-19,1008,Indigofera,suffruticosa,2,35,19,Herbaceous,,2024-07-01,,,2024-10-07,Dead,0
+S8-29,1008,Indigofera,suffruticosa,3,8,29,Herbaceous,Semi-erect,2024-07-01,2024-08-01,31.0,2024-10-07,Alive,1
+S10-7,1009,Canavalia,brasiliensis,1,10,7,Climber,Indeterminate twining,2024-06-17,2024-09-24,99.0,2025-01-13,Alive,1
+S12-5,1009,Canavalia,brasiliensis,2,12,5,Climber,Indeterminate twining,2024-06-17,2024-09-08,83.0,2025-01-13,Alive,1
+S2-15,1009,Canavalia,brasiliensis,3,2,15,Climber,Indeterminate twining,2024-06-17,2024-09-10,85.0,2025-01-13,Alive,1
+S23-19,1010,Alysicarpus,rugosus,1,23,19,Herbaceous,Semi-erect,2024-07-01,2024-08-23,53.0,2024-09-16,Alive,1
+S1-14,1010,Alysicarpus,rugosus,2,1,14,Herbaceous,Semi-erect,2024-07-01,2024-08-30,60.0,2024-09-16,Alive,1
+S11-35,1010,Alysicarpus,rugosus,3,11,35,Herbaceous,Semi-erect,2024-07-01,2024-10-03,94.0,2024-09-16,Alive,1
+S31-3,1011,Desmodium,velutinum,1,31,3,Shrub,Creeping,2024-06-24,2024-12-13,172.0,2025-02-07,Alive,1
+S34-13,1011,Desmodium,velutinum,2,34,13,Shrub,Creeping,2024-06-24,2024-12-12,171.0,2025-02-07,Alive,1
+S36-20,1011,Desmodium,velutinum,3,36,20,Shrub,Creeping,2024-06-24,2024-12-14,173.0,2025-02-07,Alive,1
+S11-17,1012,Canavalia,brasiliensis,1,11,17,Climber,Indeterminate twining,2024-06-17,2024-08-08,52.0,2024-10-07,Alive,1
+S23-8,1012,Canavalia,brasiliensis,2,23,8,Climber,Indeterminate twining,2024-06-17,2024-08-11,55.0,2024-10-07,Alive,1
+S16-30,1012,Canavalia,brasiliensis,3,16,30,Climber,Indeterminate twining,2024-06-17,2024-08-30,74.0,2024-10-07,Alive,1
+S18-5,1013,Alysicarpus,rugosus,1,18,5,Herbaceous,Prostrate,2024-07-01,2024-08-22,52.0,2024-09-04,Alive,1
+S24-17,1013,Alysicarpus,rugosus,2,24,17,Herbaceous,Prostrate,2024-07-01,2024-08-16,46.0,2024-09-04,Alive,1
+S11-39,1013,Alysicarpus,rugosus,3,11,39,Herbaceous,Prostrate,2024-07-01,2024-09-02,63.0,2024-09-04,Alive,1
+S16-27,1014,Centrosema,macrocarpum,1,16,27,Climber,Determinate twining,2024-06-17,2024-11-26,162.0,2025-02-07,Alive,1
+S22-20,1014,Centrosema,macrocarpum,2,22,20,Climber,Determinate twining,2024-06-17,2024-11-19,155.0,2025-02-07,Alive,1
+S34-17,1014,Centrosema,macrocarpum,3,34,17,Climber,Determinate twining,2024-06-17,2024-11-20,156.0,2025-02-07,Alive,1
+S8-10,1015,Desmanthus,bicornutus,1,8,10,Shrub,Erect,2024-06-24,2024-09-10,78.0,2024-09-16,Alive,1
+S31-10,1015,Desmanthus,bicornutus,2,31,10,Shrub,Erect,2024-06-24,2024-08-20,57.0,2024-09-16,Alive,1
+S16-31,1015,Desmanthus,bicornutus,3,16,31,Shrub,Erect,2024-06-24,2024-08-27,64.0,2024-09-16,Alive,1
+S32-28,1016,Chamaecrista,rotundifolia,1,32,28,Herbaceous,Semi-erect,2024-07-01,2024-08-07,37.0,2024-09-04,Alive,1
+S19-5,1016,Chamaecrista,rotundifolia,2,19,5,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S17-3,1016,Chamaecrista,rotundifolia,3,17,3,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S30-2,1017,Lablab,purpureus,1,30,2,Climber,Indeterminate twining,2024-06-17,2024-10-10,115.0,2025-02-07,Alive,1
+S29-24,1017,Lablab,purpureus,2,29,24,Climber,Indeterminate twining,2024-06-17,2024-10-10,115.0,2025-02-07,Alive,1
+S11-5,1017,Lablab,purpureus,3,11,5,Climber,Indeterminate twining,2024-06-17,2024-11-08,144.0,2025-02-07,Alive,1
+S33-21,1018,Chamaecrista,nictitans,1,33,21,Herbaceous,Erect,2024-07-01,2024-08-13,43.0,2024-09-10,Alive,1
+S5-4,1018,Chamaecrista,nictitans,2,5,4,Herbaceous,Erect,2024-07-01,2024-08-27,57.0,2024-09-10,Alive,1
+S21-16,1018,Chamaecrista,nictitans,3,21,16,Herbaceous,Erect,2024-07-01,2024-09-07,68.0,2024-09-10,Alive,1
+S32-19,1019,Clitoria,ternatea,1,32,19,Climber,Determinate twining,2024-06-17,2024-08-25,69.0,2024-09-16,Alive,1
+S24-16,1019,Clitoria,ternatea,2,24,16,Climber,Determinate twining,2024-06-17,2024-08-28,72.0,2024-09-16,Alive,1
+S8-1,1019,Clitoria,ternatea,3,8,1,Climber,Determinate twining,2024-06-17,2024-09-12,87.0,2024-09-16,Alive,1
+S21-1,1020,Aeschynomene,americana,1,21,1,Herbaceous,Semi-erect,2024-07-01,2024-12-15,167.0,2025-03-10,Alive,1
+S32-33,1020,Aeschynomene,americana,2,32,33,Herbaceous,Semi-erect,2024-07-01,2024-12-21,173.0,2025-03-10,Alive,1
+S35-10,1020,Aeschynomene,americana,3,35,10,Herbaceous,Semi-erect,2024-07-01,2024-12-28,180.0,2025-03-10,Alive,1
+S31-19,1021,Desmodium,incanum,1,31,19,Herbaceous,Semi-erect,2024-07-01,2024-08-09,39.0,2024-08-27,Alive,1
+S16-18,1021,Desmodium,incanum,2,16,18,Herbaceous,Semi-erect,2024-07-01,2024-08-08,38.0,2024-08-27,Alive,1
+S24-20,1021,Desmodium,incanum,3,24,20,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S31-1,1022,Desmodium,heterocarpon,1,31,1,Herbaceous,Creeping,2024-07-01,2024-09-08,69.0,2025-01-13,Alive,1
+S11-20,1022,Desmodium,heterocarpon,2,11,20,Herbaceous,Creeping,2024-07-01,2024-08-13,43.0,2025-01-13,Alive,1
+S13-18,1022,Desmodium,heterocarpon,3,13,18,Herbaceous,Creeping,2024-07-01,2024-09-08,69.0,2025-01-13,Alive,1
+S33-9,1023,Desmanthus,bicornutus,1,33,9,Shrub,Semi-erect,2024-06-24,2024-09-12,80.0,2024-10-07,Alive,1
+S15-13,1023,Desmanthus,bicornutus,2,15,13,Shrub,Semi-erect,2024-06-24,2024-07-25,31.0,2024-10-07,Alive,1
+S7-13,1023,Desmanthus,bicornutus,3,7,13,Shrub,Semi-erect,2024-06-24,2024-07-29,35.0,2024-10-07,Alive,1
+S17-19,1024,Stylosanthes,scabra,1,17,19,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S28-8,1024,Stylosanthes,scabra,2,28,8,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S33-15,1024,Stylosanthes,scabra,3,33,15,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S28-9,1025,Desmodium,velutinum,1,28,9,Shrub,Semi-erect,2024-06-24,2024-12-15,174.0,2025-01-13,Alive,1
+S10-12,1025,Desmodium,velutinum,2,10,12,Shrub,Semi-erect,2024-06-24,2024-12-30,189.0,2025-01-13,Alive,1
+S6-12,1025,Desmodium,velutinum,3,6,12,Shrub,Semi-erect,2024-06-24,2025-01-03,193.0,2025-01-13,Alive,1
+S20-19,1026,Centrosema,macrocarpum,1,20,19,Climber,Indeterminate twining,2024-06-17,2024-10-05,110.0,2025-01-13,Alive,1
+S18-17,1026,Centrosema,macrocarpum,2,18,17,Climber,Indeterminate twining,2024-06-17,2024-10-11,116.0,2025-01-13,Alive,1
+S1-10,1026,Centrosema,macrocarpum,3,1,10,Climber,Indeterminate twining,2024-06-17,2024-10-09,114.0,2025-01-13,Alive,1
+S22-17,1027,Centrosema,molle,1,22,17,Climber,Indeterminate twining,2024-06-17,2024-11-14,150.0,2025-01-13,Alive,1
+S3-11,1027,Centrosema,molle,2,3,11,Climber,Indeterminate twining,2024-06-17,2024-11-16,152.0,2025-01-13,Alive,1
+S15-21,1027,Centrosema,molle,3,15,21,Climber,Indeterminate twining,2024-06-17,2024-11-30,166.0,2025-01-13,Alive,1
+S25-2,1028,Desmodium,incanum,1,25,2,Herbaceous,Semi-erect,2024-07-01,2024-08-31,61.0,2024-09-10,Alive,1
+S24-1,1028,Desmodium,incanum,2,24,1,Herbaceous,Semi-erect,2024-07-01,2024-08-06,36.0,2024-09-10,Alive,1
+S18-4,1028,Desmodium,incanum,3,18,4,Herbaceous,Semi-erect,2024-07-01,2024-08-18,48.0,2024-09-10,Alive,1
+S22-22,1029,Desmanthus,virgatus,1,22,22,Shrub,Creeping,2024-06-24,2024-08-02,39.0,2024-08-27,Alive,1
+S35-20,1029,Desmanthus,virgatus,2,35,20,Shrub,Creeping,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S23-15,1029,Desmanthus,virgatus,3,23,15,Shrub,Creeping,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S26-2,1030,Alysicarpus,vaginalis,1,26,2,Herbaceous,Creeping,2024-07-01,2024-08-06,36.0,2024-10-07,Alive,1
+S8-26,1030,Alysicarpus,vaginalis,2,8,26,Herbaceous,Creeping,2024-07-01,2024-09-07,68.0,2024-10-07,Alive,1
+S9-11,1030,Alysicarpus,vaginalis,3,9,11,Herbaceous,Creeping,2024-07-01,2024-08-18,48.0,2024-10-07,Alive,1
+S21-27,1031,Crotalaria,juncea,1,21,27,Herbaceous,Erect,2024-07-01,2024-09-02,63.0,2024-09-10,Alive,1
+S20-5,1031,Crotalaria,juncea,2,20,5,Herbaceous,Erect,2024-07-01,2024-09-03,64.0,2024-09-10,Alive,1
+S12-19,1031,Crotalaria,juncea,3,12,19,Herbaceous,Erect,2024-07-01,2024-08-27,57.0,2024-09-10,Alive,1
+S16-21,1032,Desmanthus,virgatus,1,16,21,Shrub,Semi-erect,2024-06-24,2024-08-28,65.0,2024-10-07,Alive,1
+S13-34,1032,Desmanthus,virgatus,2,13,34,Shrub,Semi-erect,2024-06-24,2024-08-19,56.0,2024-10-07,Alive,1
+S11-19,1032,Desmanthus,virgatus,3,11,19,Shrub,Semi-erect,2024-06-24,2024-09-01,69.0,2024-10-07,Alive,1
+S19-13,1033,Desmanthus,subulatus,1,19,13,Shrub,Semi-erect,2024-06-24,2024-09-08,76.0,2024-10-07,Alive,1
+S4-15,1033,Desmanthus,subulatus,2,4,15,Shrub,Semi-erect,2024-06-24,2024-08-31,68.0,2024-10-07,Alive,1
+S35-6,1033,Desmanthus,subulatus,3,35,6,Shrub,Semi-erect,2024-06-24,2024-08-09,46.0,2024-10-07,Alive,1
+S20-2,1034,Centrosema,acutifolium,1,20,2,Climber,Determinate twining,2024-06-17,2024-11-28,164.0,2025-03-10,Alive,1
+S8-3,1034,Centrosema,acutifolium,2,8,3,Climber,Determinate twining,2024-06-17,2024-12-06,172.0,2025-03-10,Alive,1
+S11-38,1034,Centrosema,acutifolium,3,11,38,Climber,Determinate twining,2024-06-17,2024-11-29,165.0,2025-03-10,Alive,1
+S21-7,1035,Aeschynomene,villosa,1,21,7,Herbaceous,Creeping,2024-07-01,2024-09-11,72.0,2024-09-04,Alive,1
+S13-38,1035,Aeschynomene,villosa,2,13,38,Herbaceous,Creeping,2024-07-01,2024-09-08,69.0,2024-09-04,Alive,1
+S16-19,1035,Aeschynomene,villosa,3,16,19,Herbaceous,Creeping,2024-07-01,2024-09-26,87.0,2024-09-04,Alive,1
+S19-39,1036,Centrosema,molle x acutifolium,1,19,39,Climber,Indeterminate twining,2024-06-17,2024-08-15,59.0,2024-09-16,Alive,1
+S1-7,1036,Centrosema,molle x acutifolium,2,1,7,Climber,Indeterminate twining,2024-06-17,2024-07-30,43.0,2024-09-16,Alive,1
+S21-37,1036,Centrosema,molle x acutifolium,3,21,37,Climber,Indeterminate twining,2024-06-17,2024-08-24,68.0,2024-09-16,Alive,1
+S32-22,1037,Indigofera,cryptantha,1,32,22,Herbaceous,Semi-erect,2024-07-01,2024-09-07,68.0,2024-11-12,Alive,1
+S33-18,1037,Indigofera,cryptantha,2,33,18,Herbaceous,Semi-erect,2024-07-01,2024-09-01,62.0,2024-11-12,Alive,1
+S32-17,1037,Indigofera,cryptantha,3,32,17,Herbaceous,Semi-erect,2024-07-01,2024-08-23,53.0,2024-11-12,Alive,1
+S8-23,1038,Desmodium,oblongum,1,8,23,Shrub,Semi-erect,2024-06-24,2024-10-30,128.0,2025-03-10,Alive,1
+S29-33,1038,Desmodium,oblongum,2,29,33,Shrub,Semi-erect,2024-06-24,2024-12-09,168.0,2025-03-10,Alive,1
+S33-2,1038,Desmodium,oblongum,3,33,2,Shrub,Semi-erect,2024-06-24,2024-11-25,154.0,2025-03-10,Alive,1
+S31-5,1039,Clitoria,ternatea,1,31,5,Climber,Determinate twining,2024-06-17,2024-08-11,55.0,2024-09-10,Alive,1
+S36-18,1039,Clitoria,ternatea,2,36,18,Climber,Determinate twining,2024-06-17,2024-08-12,56.0,2024-09-10,Alive,1
+S26-3,1039,Clitoria,ternatea,3,26,3,Climber,Determinate twining,2024-06-17,2024-07-31,44.0,2024-09-10,Alive,1
+S17-13,1040,Desmodium,cinereum,1,17,13,Shrub,Erect,2024-06-24,2024-09-20,88.0,2025-01-13,Alive,1
+S9-10,1040,Desmodium,cinereum,2,9,10,Shrub,Erect,2024-06-24,2024-08-19,56.0,2025-01-13,Alive,1
+S26-19,1040,Desmodium,cinereum,3,26,19,Shrub,Erect,2024-06-24,2024-10-01,99.0,2025-01-13,Alive,1
+S5-14,1041,Dioclea,virgata,1,5,14,Climber,Determinate twining,2024-06-17,2025-01-15,212.0,2025-03-10,Alive,1
+S20-17,1041,Dioclea,virgata,2,20,17,Climber,Determinate twining,2024-06-17,2025-01-20,217.0,2025-03-10,Alive,1
+S11-28,1041,Dioclea,virgata,3,11,28,Climber,Determinate twining,2024-06-17,2025-02-03,231.0,2025-03-10,Alive,1
+S7-8,1042,Centrosema,molle,1,7,8,Climber,Indeterminate twining,2024-06-17,2024-12-11,177.0,2025-01-13,Alive,1
+S2-26,1042,Centrosema,molle,2,2,26,Climber,Indeterminate twining,2024-06-17,2024-11-29,165.0,2025-01-13,Alive,1
+S23-6,1042,Centrosema,molle,3,23,6,Climber,Indeterminate twining,2024-06-17,2024-11-16,152.0,2025-01-13,Alive,1
+S21-17,1043,Centrosema,acutifolium,1,21,17,Climber,Indeterminate twining,2024-06-17,2024-08-09,53.0,2024-11-12,Alive,1
+S29-27,1043,Centrosema,acutifolium,2,29,27,Climber,Indeterminate twining,2024-06-17,2024-09-12,87.0,2024-11-12,Alive,1
+S24-9,1043,Centrosema,acutifolium,3,24,9,Climber,Indeterminate twining,2024-06-17,2024-08-29,73.0,2024-11-12,Alive,1
+S24-2,1044,Centrosema,brasilianum,1,24,2,Climber,Indeterminate twining,2024-06-17,2024-08-17,61.0,2024-10-07,Alive,1
+S5-1,1044,Centrosema,brasilianum,2,5,1,Climber,Indeterminate twining,2024-06-17,2024-08-17,61.0,2024-10-07,Alive,1
+S11-33,1044,Centrosema,brasilianum,3,11,33,Climber,Indeterminate twining,2024-06-17,2024-09-01,76.0,2024-10-07,Alive,1
+S36-3,1045,Crotalaria,pallida,1,36,3,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S21-18,1045,Crotalaria,pallida,2,21,18,Herbaceous,,2024-07-01,,,2024-09-04,Dead,0
+S23-4,1045,Crotalaria,pallida,3,23,4,Herbaceous,Semi-erect,2024-07-01,2024-08-24,54.0,2024-09-04,Alive,1
+S24-18,1046,Desmodium,strigillosum,1,24,18,Herbaceous,Prostrate,2024-07-01,2025-01-10,193.0,2025-03-10,Alive,1
+S11-7,1046,Desmodium,strigillosum,2,11,7,Herbaceous,Prostrate,2024-07-01,2025-01-23,206.0,2025-03-10,Alive,1
+S4-3,1046,Desmodium,strigillosum,3,4,3,Herbaceous,Prostrate,2024-07-01,2024-12-20,172.0,2025-03-10,Alive,1
+S11-34,1047,Canavalia,sp.,1,11,34,Climber,Indeterminate twining,2024-06-17,2024-09-14,89.0,2024-10-07,Alive,1
+S21-28,1047,Canavalia,sp.,2,21,28,Climber,Indeterminate twining,2024-06-17,2024-09-13,88.0,2024-10-07,Alive,1
+S25-33,1047,Canavalia,sp.,3,25,33,Climber,Indeterminate twining,2024-06-17,2024-09-04,79.0,2024-10-07,Alive,1
+S1-5,1048,Canavalia,sp.,1,1,5,Climber,Indeterminate twining,2024-06-17,2024-09-11,86.0,2024-09-16,Alive,1
+S19-1,1048,Canavalia,sp.,2,19,1,Climber,Indeterminate twining,2024-06-17,2024-09-16,91.0,2024-09-16,Alive,1
+S21-3,1048,Canavalia,sp.,3,21,3,Climber,Indeterminate twining,2024-06-17,2024-08-16,60.0,2024-09-16,Alive,1
+S21-12,1049,Clitoria,ternatea,1,21,12,Climber,Determinate twining,2024-06-17,2024-09-05,80.0,2024-09-04,Alive,1
+S17-14,1049,Clitoria,ternatea,2,17,14,Climber,Determinate twining,2024-06-17,2024-08-19,63.0,2024-09-04,Alive,1
+S20-1,1049,Clitoria,ternatea,3,20,1,Climber,Determinate twining,2024-06-17,2024-09-02,77.0,2024-09-04,Alive,1
+S32-5,1050,Canavalia,sp.,1,32,5,Climber,Indeterminate twining,2024-06-17,2024-09-30,105.0,2024-09-16,Alive,1
+S11-23,1050,Canavalia,sp.,2,11,23,Climber,Indeterminate twining,2024-06-17,2024-09-11,86.0,2024-09-16,Alive,1
+S21-33,1050,Canavalia,sp.,3,21,33,Climber,Indeterminate twining,2024-06-17,2024-10-27,132.0,2024-09-16,Alive,1
+S5-16,1051,Stylosanthes,hamata,1,5,16,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-08-27,Alive,1
+S25-30,1051,Stylosanthes,hamata,2,25,30,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S11-21,1051,Stylosanthes,hamata,3,11,21,Herbaceous,Semi-erect,2024-07-01,2024-08-05,35.0,2024-08-27,Alive,1
+S8-32,1052,Desmodium,velutinum,1,8,32,Shrub,Semi-erect,2024-06-24,2025-02-07,228.0,2025-02-07,Alive,1
+S1-2,1052,Desmodium,velutinum,2,1,2,Shrub,Semi-erect,2024-06-24,2025-01-04,194.0,2025-02-07,Alive,1
+S16-32,1052,Desmodium,velutinum,3,16,32,Shrub,Semi-erect,2024-06-24,2025-01-12,202.0,2025-02-07,Alive,1
+S8-37,1053,Indigofera,lespedezioides,1,8,37,Herbaceous,Semi-erect,2024-07-01,2024-08-16,46.0,2024-09-16,Alive,1
+S32-35,1053,Indigofera,lespedezioides,2,32,35,Herbaceous,Semi-erect,2024-07-01,2024-09-04,65.0,2024-09-16,Alive,1
+S17-9,1053,Indigofera,lespedezioides,3,17,9,Herbaceous,Semi-erect,2024-07-01,2024-08-16,46.0,2024-09-16,Alive,1
+S22-2,1054,Centrosema,macrocarpum,1,22,2,Climber,Indeterminate twining,2024-06-17,2024-10-08,113.0,2025-01-13,Alive,1
+S5-37,1054,Centrosema,macrocarpum,2,5,37,Climber,Indeterminate twining,2024-06-17,2024-10-31,136.0,2025-01-13,Alive,1
+S11-14,1054,Centrosema,macrocarpum,3,11,14,Climber,Indeterminate twining,2024-06-17,2024-10-22,127.0,2025-01-13,Alive,1
+S32-3,1055,Alysicarpus,rugosus,1,32,3,Herbaceous,Semi-erect,2024-07-01,2024-09-12,73.0,2024-09-16,Alive,1
+S19-22,1055,Alysicarpus,rugosus,2,19,22,Herbaceous,Semi-erect,2024-07-01,2024-09-15,76.0,2024-09-16,Alive,1
+S25-13,1055,Alysicarpus,rugosus,3,25,13,Herbaceous,Semi-erect,2024-07-01,2024-09-28,89.0,2024-09-16,Alive,1
+S2-12,1056,Alysicarpus,rugosus,1,2,12,Herbaceous,Semi-erect,2024-07-01,2024-08-27,57.0,2024-09-10,Alive,1
+S1-4,1056,Alysicarpus,rugosus,2,1,4,Herbaceous,Semi-erect,2024-07-01,2024-08-11,41.0,2024-09-10,Alive,1
+S5-30,1056,Alysicarpus,rugosus,3,5,30,Herbaceous,Semi-erect,2024-07-01,2024-08-15,45.0,2024-09-10,Alive,1
+S29-14,1057,Stylosanthes,guianensis,1,29,14,Herbaceous,Prostrate,2024-07-01,2024-10-15,106.0,2025-01-13,Alive,1
+S8-18,1057,Stylosanthes,guianensis,2,8,18,Herbaceous,Prostrate,2024-07-01,2024-11-03,125.0,2025-01-13,Alive,1
+S11-22,1057,Stylosanthes,guianensis,3,11,22,Herbaceous,Prostrate,2024-07-01,2024-09-27,88.0,2025-01-13,Alive,1
+S36-21,1058,Calopogonium,mucunoides,1,36,21,Climber,,2024-06-17,,,2025-01-13,Dead,0
+S19-24,1058,Calopogonium,mucunoides,2,19,24,Climber,Determinate twining,2024-06-17,2024-11-07,143.0,2025-01-13,Alive,1
+S35-36,1058,Calopogonium,mucunoides,3,35,36,Climber,Determinate twining,2024-06-17,2024-10-07,112.0,2025-01-13,Alive,1
+S24-22,1059,Desmodium,cajanifolium,1,24,22,Shrub,Erect,2024-06-24,2024-12-19,178.0,2025-03-10,Alive,1
+S4-20,1059,Desmodium,cajanifolium,2,4,20,Shrub,Erect,2024-06-24,2024-12-19,178.0,2025-03-10,Alive,1
+S3-20,1059,Desmodium,cajanifolium,3,3,20,Shrub,Erect,2024-06-24,2024-12-12,171.0,2025-03-10,Alive,1
+S7-3,1060,Centrosema,plumieri,1,7,3,Climber,Determinate twining,2024-06-17,2024-10-22,127.0,2025-01-13,Alive,1
+S2-28,1060,Centrosema,plumieri,2,2,28,Climber,Determinate twining,2024-06-17,2024-10-20,125.0,2025-01-13,Alive,1
+S4-21,1060,Centrosema,plumieri,3,4,21,Climber,Determinate twining,2024-06-17,2024-09-30,105.0,2025-01-13,Alive,1
+S32-12,1061,Aeschynomene,indica,1,32,12,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S29-13,1061,Aeschynomene,indica,2,29,13,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S24-12,1061,Aeschynomene,indica,3,24,12,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S15-15,1062,Desmanthus,pubescens,1,15,15,Shrub,Semi-erect,2024-06-24,2024-09-05,73.0,2024-09-16,Alive,1
+S14-21,1062,Desmanthus,pubescens,2,14,21,Shrub,Semi-erect,2024-06-24,2024-09-13,81.0,2024-09-16,Alive,1
+S36-22,1062,Desmanthus,pubescens,3,36,22,Shrub,Semi-erect,2024-06-24,2024-09-20,88.0,2024-09-16,Alive,1
+S12-6,1063,Desmodium,gangeticum,1,12,6,Shrub,Semi-erect,2024-06-24,2024-11-01,130.0,2024-09-04,Alive,1
+S20-3,1063,Desmodium,gangeticum,2,20,3,Shrub,Semi-erect,2024-06-24,2024-09-27,95.0,2024-09-04,Alive,1
+S27-7,1063,Desmodium,gangeticum,3,27,7,Shrub,Semi-erect,2024-06-24,2024-10-24,122.0,2024-09-04,Alive,1
+S8-19,1064,Desmanthus,subulatus,1,8,19,Shrub,Semi-erect,2024-06-24,2024-09-07,75.0,2024-10-07,Alive,1
+S24-4,1064,Desmanthus,subulatus,2,24,4,Shrub,Semi-erect,2024-06-24,2024-08-08,45.0,2024-10-07,Alive,1
+S31-17,1064,Desmanthus,subulatus,3,31,17,Shrub,Semi-erect,2024-06-24,2024-08-23,60.0,2024-10-07,Alive,1
+S34-3,1065,Calopogonium,mucunoides,1,34,3,Climber,Determinate twining,2024-06-17,2024-10-19,124.0,2025-01-13,Alive,1
+S9-19,1065,Calopogonium,mucunoides,2,9,19,Climber,Determinate twining,2024-06-17,2024-10-01,106.0,2025-01-13,Alive,1
+S9-1,1065,Calopogonium,mucunoides,3,9,1,Climber,Determinate twining,2024-06-17,2024-10-03,108.0,2025-01-13,Alive,1
+S12-1,1066,Desmodium,cinereum,1,12,1,Herbaceous,Erect,2024-07-01,2024-08-16,46.0,2024-09-16,Alive,1
+S23-13,1066,Desmodium,cinereum,2,23,13,Herbaceous,Erect,2024-07-01,2024-09-14,75.0,2024-09-16,Alive,1
+S29-3,1066,Desmodium,cinereum,3,29,3,Herbaceous,Erect,2024-07-01,2024-08-17,47.0,2024-09-16,Alive,1
+S19-33,1067,Desmodium,cinereum,1,19,33,Shrub,Semi-erect,2024-06-24,2024-10-04,102.0,2024-10-07,Alive,1
+S36-17,1067,Desmodium,cinereum,2,36,17,Shrub,Semi-erect,2024-06-24,2024-09-23,91.0,2024-10-07,Alive,1
+S12-7,1067,Desmodium,cinereum,3,12,7,Shrub,Semi-erect,2024-06-24,2024-09-04,72.0,2024-10-07,Alive,1
+S2-34,1068,Canavalia,brasiliensis,1,2,34,Climber,Indeterminate twining,2024-06-17,2024-09-09,84.0,2024-09-16,Alive,1
+S17-6,1068,Canavalia,brasiliensis,2,17,6,Climber,Indeterminate twining,2024-06-17,2024-09-17,92.0,2024-09-16,Alive,1
+S34-15,1068,Canavalia,brasiliensis,3,34,15,Climber,Indeterminate twining,2024-06-17,2024-09-20,95.0,2024-09-16,Alive,1
+S29-5,1069,Lablab,purpureus,1,29,5,Climber,Indeterminate twining,2024-06-17,2024-10-25,130.0,2025-03-10,Alive,1
+S29-26,1069,Lablab,purpureus,2,29,26,Climber,Indeterminate twining,2024-06-17,2024-10-06,111.0,2025-03-10,Alive,1
+S34-10,1069,Lablab,purpureus,3,34,10,Climber,Indeterminate twining,2024-06-17,2024-10-07,112.0,2025-03-10,Alive,1
+S22-11,1070,Crotalaria,verrucosa,1,22,11,Herbaceous,Semi-erect,2024-07-01,2024-11-06,128.0,2025-03-10,Alive,1
+S29-23,1070,Crotalaria,verrucosa,2,29,23,Herbaceous,Semi-erect,2024-07-01,2024-11-11,133.0,2025-03-10,Alive,1
+S28-12,1070,Crotalaria,verrucosa,3,28,12,Herbaceous,Semi-erect,2024-07-01,2024-11-01,123.0,2025-03-10,Alive,1
+S31-6,1071,Dioclea,virgata,1,31,6,Climber,Determinate twining,2024-06-17,2024-11-27,163.0,2025-03-10,Alive,1
+S8-7,1071,Dioclea,virgata,2,8,7,Climber,Determinate twining,2024-06-17,2024-12-04,170.0,2025-03-10,Alive,1
+S12-3,1071,Dioclea,virgata,3,12,3,Climber,Determinate twining,2024-06-17,2025-01-10,207.0,2025-03-10,Alive,1
+S35-28,1072,Crotalaria,juncea,1,35,28,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S2-37,1072,Crotalaria,juncea,2,2,37,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S10-2,1072,Crotalaria,juncea,3,10,2,Herbaceous,Erect,2024-07-01,2024-08-14,44.0,2024-08-27,Alive,1
+S32-37,1073,Canavalia,sp.,1,32,37,Climber,Indeterminate twining,2024-06-17,2024-10-16,121.0,2024-09-16,Alive,1
+S16-17,1073,Canavalia,sp.,2,16,17,Climber,Indeterminate twining,2024-06-17,2024-09-30,105.0,2024-09-16,Alive,1
+S28-21,1073,Canavalia,sp.,3,28,21,Climber,Indeterminate twining,2024-06-17,2024-09-05,80.0,2024-09-16,Alive,1
+S3-15,1074,Crotalaria,maypurensis,1,3,15,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S10-6,1074,Crotalaria,maypurensis,2,10,6,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S8-5,1074,Crotalaria,maypurensis,3,8,5,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S4-5,1075,Canavalia,sp.,1,4,5,Climber,Indeterminate twining,2024-06-17,2024-08-29,73.0,2024-09-16,Alive,1
+S28-5,1075,Canavalia,sp.,2,28,5,Climber,Indeterminate twining,2024-06-17,2024-08-30,74.0,2024-09-16,Alive,1
+S20-10,1075,Canavalia,sp.,3,20,10,Climber,Indeterminate twining,2024-06-17,2024-09-17,92.0,2024-09-16,Alive,1
+S25-31,1076,Canavalia,brasiliensis,1,25,31,Climber,Indeterminate twining,2024-06-17,2024-09-14,89.0,2024-09-16,Alive,1
+S27-16,1076,Canavalia,brasiliensis,2,27,16,Climber,Indeterminate twining,2024-06-17,2024-09-20,95.0,2024-09-16,Alive,1
+S10-10,1076,Canavalia,brasiliensis,3,10,10,Climber,Indeterminate twining,2024-06-17,2024-09-11,86.0,2024-09-16,Alive,1
+S5-21,1077,Clitoria,ternatea,1,5,21,Climber,Determinate twining,2024-06-17,2024-07-29,42.0,2024-09-10,Alive,1
+S29-15,1077,Clitoria,ternatea,2,29,15,Climber,Determinate twining,2024-06-17,2024-08-08,52.0,2024-09-10,Alive,1
+S16-5,1077,Clitoria,ternatea,3,16,5,Climber,Determinate twining,2024-06-17,2024-08-25,69.0,2024-09-10,Alive,1
+S2-7,1078,Desmodium,strigillosum,1,2,7,Herbaceous,Prostrate,2024-07-01,2024-11-06,128.0,2025-01-13,Alive,1
+S6-14,1078,Desmodium,strigillosum,2,6,14,Herbaceous,Prostrate,2024-07-01,2024-10-30,121.0,2025-01-13,Alive,1
+S32-1,1078,Desmodium,strigillosum,3,32,1,Herbaceous,Prostrate,2024-07-01,2024-11-18,140.0,2025-01-13,Alive,1
+S35-34,1079,Chamaecrista,nictitans,1,35,34,Herbaceous,Erect,2024-07-01,2024-09-26,87.0,2024-09-10,Alive,1
+S13-5,1079,Chamaecrista,nictitans,2,13,5,Herbaceous,Erect,2024-07-01,2024-10-14,105.0,2024-09-10,Alive,1
+S6-18,1079,Chamaecrista,nictitans,3,6,18,Herbaceous,Erect,2024-07-01,2024-08-28,58.0,2024-09-10,Alive,1
+S33-17,1080,Centrosema,macrocarpum,1,33,17,Climber,Indeterminate twining,2024-06-17,2024-11-13,149.0,2025-01-13,Alive,1
+S24-11,1080,Centrosema,macrocarpum,2,24,11,Climber,Indeterminate twining,2024-06-17,2024-11-17,153.0,2025-01-13,Alive,1
+S35-33,1080,Centrosema,macrocarpum,3,35,33,Climber,Indeterminate twining,2024-06-17,2024-10-30,135.0,2025-01-13,Alive,1
+S25-22,1081,Alysicarpus,rugosus,1,25,22,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-16,Alive,1
+S6-6,1081,Alysicarpus,rugosus,2,6,6,Herbaceous,Semi-erect,2024-07-01,2024-08-31,61.0,2024-09-16,Alive,1
+S32-39,1081,Alysicarpus,rugosus,3,32,39,Herbaceous,Semi-erect,2024-07-01,2024-09-17,78.0,2024-09-16,Alive,1
+S21-30,1082,Alysicarpus,rugosus,1,21,30,Herbaceous,Prostrate,2024-07-01,2024-09-09,70.0,2024-09-04,Alive,1
+S34-19,1082,Alysicarpus,rugosus,2,34,19,Herbaceous,Prostrate,2024-07-01,2024-09-02,63.0,2024-09-04,Alive,1
+S23-10,1082,Alysicarpus,rugosus,3,23,10,Herbaceous,Prostrate,2024-07-01,2024-08-22,52.0,2024-09-04,Alive,1
+S13-6,1083,Crotalaria,nitens,1,13,6,Herbaceous,Semi-erect,2024-07-01,2024-09-23,84.0,2024-09-16,Alive,1
+S23-2,1083,Crotalaria,nitens,2,23,2,Herbaceous,Semi-erect,2024-07-01,2024-08-22,52.0,2024-09-16,Alive,1
+S30-11,1083,Crotalaria,nitens,3,30,11,Herbaceous,Semi-erect,2024-07-01,2024-08-17,47.0,2024-09-16,Alive,1
+S11-9,1084,Galactia,glaucescens,1,11,9,Herbaceous,Semi-erect,2024-07-01,2024-11-25,147.0,2025-01-13,Alive,1
+S26-5,1084,Galactia,glaucescens,2,26,5,Herbaceous,Semi-erect,2024-07-01,2024-10-16,107.0,2025-01-13,Alive,1
+S28-18,1084,Galactia,glaucescens,3,28,18,Herbaceous,Semi-erect,2024-07-01,2024-11-16,138.0,2025-01-13,Alive,1
+S1-22,1085,Clitoria,ternatea,1,1,22,Climber,Determinate twining,2024-06-17,2024-08-05,49.0,2024-09-04,Alive,1
+S28-14,1085,Clitoria,ternatea,2,28,14,Climber,Determinate twining,2024-06-17,2024-07-28,41.0,2024-09-04,Alive,1
+S2-25,1085,Clitoria,ternatea,3,2,25,Climber,Determinate twining,2024-06-17,2024-07-29,42.0,2024-09-04,Alive,1
+S10-21,1086,Desmodium,heterocarpon,1,10,21,Herbaceous,Creeping,2024-07-01,2024-11-12,134.0,2025-01-13,Alive,1
+S15-14,1086,Desmodium,heterocarpon,2,15,14,Herbaceous,Creeping,2024-07-01,2024-11-11,133.0,2025-01-13,Alive,1
+S29-32,1086,Desmodium,heterocarpon,3,29,32,Herbaceous,Creeping,2024-07-01,2024-11-03,125.0,2025-01-13,Alive,1
+S3-7,1087,Centrosema,macrocarpum,1,3,7,Climber,,2024-06-17,,,2025-02-07,Dead,0
+S29-38,1087,Centrosema,macrocarpum,2,29,38,Climber,Determinate twining,2024-06-17,2024-12-17,183.0,2025-02-07,Alive,1
+S32-38,1087,Centrosema,macrocarpum,3,32,38,Climber,Determinate twining,2024-06-17,2024-12-30,196.0,2025-02-07,Alive,1
+S29-37,1088,Indigofera,suffruticosa,1,29,37,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-16,Alive,1
+S30-13,1088,Indigofera,suffruticosa,2,30,13,Herbaceous,Semi-erect,2024-07-01,2024-08-30,60.0,2024-09-16,Alive,1
+S12-14,1088,Indigofera,suffruticosa,3,12,14,Herbaceous,Semi-erect,2024-07-01,2024-08-29,59.0,2024-09-16,Alive,1
+S22-19,1089,Desmodium,oblongum,1,22,19,Shrub,Semi-erect,2024-06-24,2024-11-20,149.0,2025-03-10,Alive,1
+S31-20,1089,Desmodium,oblongum,2,31,20,Shrub,Semi-erect,2024-06-24,2024-11-27,156.0,2025-03-10,Alive,1
+S33-19,1089,Desmodium,oblongum,3,33,19,Shrub,Semi-erect,2024-06-24,2024-11-28,157.0,2025-03-10,Alive,1
+S36-16,1090,Clitoria,ternatea,1,36,16,Climber,Determinate twining,2024-06-17,2024-08-23,67.0,2024-09-16,Alive,1
+S10-15,1090,Clitoria,ternatea,2,10,15,Climber,Determinate twining,2024-06-17,2024-08-17,61.0,2024-09-16,Alive,1
+S15-3,1090,Clitoria,ternatea,3,15,3,Climber,Determinate twining,2024-06-17,2024-08-21,65.0,2024-09-16,Alive,1
+S3-10,1091,Alysicarpus,rugosus,1,3,10,Herbaceous,Semi-erect,2024-07-01,2024-08-15,45.0,2024-09-04,Alive,1
+S18-21,1091,Alysicarpus,rugosus,2,18,21,Herbaceous,Semi-erect,2024-07-01,2024-08-08,38.0,2024-09-04,Alive,1
+S32-8,1091,Alysicarpus,rugosus,3,32,8,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-04,Alive,1
+S25-21,1092,Crotalaria,paulina,1,25,21,Herbaceous,Semi-erect,2024-07-01,2024-09-19,80.0,2025-01-13,Alive,1
+S28-2,1092,Crotalaria,paulina,2,28,2,Herbaceous,Semi-erect,2024-07-01,2024-10-02,93.0,2025-01-13,Alive,1
+S21-23,1092,Crotalaria,paulina,3,21,23,Herbaceous,Semi-erect,2024-07-01,2024-09-26,87.0,2025-01-13,Alive,1
+S4-10,1093,Chamaecrista,rotundifolia,1,4,10,Herbaceous,Creeping,2024-07-01,2024-09-19,80.0,2025-01-13,Alive,1
+S35-14,1093,Chamaecrista,rotundifolia,2,35,14,Herbaceous,Creeping,2024-07-01,2024-09-11,72.0,2025-01-13,Alive,1
+S28-1,1093,Chamaecrista,rotundifolia,3,28,1,Herbaceous,Creeping,2024-07-01,2024-09-27,88.0,2025-01-13,Alive,1
+S26-11,1094,Aeschynomene,americana,1,26,11,Herbaceous,Erect,2024-07-01,2024-09-11,72.0,2024-08-27,Alive,1
+S27-21,1094,Aeschynomene,americana,2,27,21,Herbaceous,Erect,2024-07-01,2024-09-27,88.0,2024-08-27,Alive,1
+S3-5,1094,Aeschynomene,americana,3,3,5,Herbaceous,Erect,2024-07-01,2024-10-12,103.0,2024-08-27,Alive,1
+S20-16,1095,Desmodium,heterocarpon,1,20,16,Herbaceous,Creeping,2024-07-01,2024-09-15,76.0,2025-01-13,Alive,1
+S26-17,1095,Desmodium,heterocarpon,2,26,17,Herbaceous,,2024-07-01,,,2025-01-13,Dead,0
+S10-11,1095,Desmodium,heterocarpon,3,10,11,Herbaceous,Creeping,2024-07-01,2024-09-05,66.0,2025-01-13,Alive,1
+S1-1,1096,Stylosanthes,scabra,1,1,1,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S35-2,1096,Stylosanthes,scabra,2,35,2,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S30-4,1096,Stylosanthes,scabra,3,30,4,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S4-9,1097,Galactia,glaucescens,1,4,9,Herbaceous,Semi-erect,2024-07-01,2024-11-21,143.0,2025-01-13,Alive,1
+S13-3,1097,Galactia,glaucescens,2,13,3,Herbaceous,Semi-erect,2024-07-01,2024-11-28,150.0,2025-01-13,Alive,1
+S30-5,1097,Galactia,glaucescens,3,30,5,Herbaceous,Semi-erect,2024-07-01,2024-12-11,163.0,2025-01-13,Alive,1
+S5-26,1098,Centrosema,molle x acutifolium,1,5,26,Climber,Indeterminate twining,2024-06-17,2024-08-23,67.0,2024-11-12,Alive,1
+S8-27,1098,Centrosema,molle x acutifolium,2,8,27,Climber,Indeterminate twining,2024-06-17,2024-09-21,96.0,2024-11-12,Alive,1
+S13-15,1098,Centrosema,molle x acutifolium,3,13,15,Climber,Indeterminate twining,2024-06-17,2024-09-12,87.0,2024-11-12,Alive,1
+S10-16,1099,Lablab,purpureus,1,10,16,Climber,Indeterminate twining,2024-06-17,2024-08-19,63.0,2024-10-07,Alive,1
+S29-17,1099,Lablab,purpureus,2,29,17,Climber,Indeterminate twining,2024-06-17,2024-09-27,102.0,2024-10-07,Alive,1
+S34-2,1099,Lablab,purpureus,3,34,2,Climber,Indeterminate twining,2024-06-17,2024-09-09,84.0,2024-10-07,Alive,1
+S12-9,1100,Desmodium,velutinum,1,12,9,Shrub,Semi-erect,2024-06-24,2024-12-30,189.0,2025-01-13,Alive,1
+S12-4,1100,Desmodium,velutinum,2,12,4,Shrub,Semi-erect,2024-06-24,2024-12-14,173.0,2025-01-13,Alive,1
+S24-15,1100,Desmodium,velutinum,3,24,15,Shrub,Semi-erect,2024-06-24,2025-01-01,191.0,2025-01-13,Alive,1
+S34-16,1101,Canavalia,sp.,1,34,16,Climber,Indeterminate twining,2024-06-17,2024-09-19,94.0,2024-09-16,Alive,1
+S8-39,1101,Canavalia,sp.,2,8,39,Climber,Indeterminate twining,2024-06-17,2024-08-08,52.0,2024-09-16,Alive,1
+S17-21,1101,Canavalia,sp.,3,17,21,Climber,Indeterminate twining,2024-06-17,2024-09-15,90.0,2024-09-16,Alive,1
+S34-7,1102,Aeschynomene,americana,1,34,7,Herbaceous,Erect,2024-07-01,2024-08-18,48.0,2024-08-27,Alive,1
+S27-14,1102,Aeschynomene,americana,2,27,14,Herbaceous,Erect,2024-07-01,2024-08-31,61.0,2024-08-27,Alive,1
+S10-4,1102,Aeschynomene,americana,3,10,4,Herbaceous,Erect,2024-07-01,2024-08-22,52.0,2024-08-27,Alive,1
+S16-20,1103,Alysicarpus,rugosus,1,16,20,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S34-9,1103,Alysicarpus,rugosus,2,34,9,Herbaceous,Semi-erect,2024-07-01,2024-08-12,42.0,2024-09-04,Alive,1
+S4-8,1103,Alysicarpus,rugosus,3,4,8,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S32-20,1104,Alysicarpus,ferrugineus,1,32,20,Herbaceous,Prostrate,2024-07-01,2024-09-07,68.0,2025-01-13,Alive,1
+S30-20,1104,Alysicarpus,ferrugineus,2,30,20,Herbaceous,Prostrate,2024-07-01,2024-09-24,85.0,2025-01-13,Alive,1
+S15-5,1104,Alysicarpus,ferrugineus,3,15,5,Herbaceous,Prostrate,2024-07-01,2024-09-14,75.0,2025-01-13,Alive,1
+S32-36,1105,Canavalia,sp.,1,32,36,Climber,Indeterminate twining,2024-06-17,2024-09-23,98.0,2024-09-16,Alive,1
+S30-16,1105,Canavalia,sp.,2,30,16,Climber,Indeterminate twining,2024-06-17,2024-08-24,68.0,2024-09-16,Alive,1
+S34-12,1105,Canavalia,sp.,3,34,12,Climber,Indeterminate twining,2024-06-17,2024-09-13,88.0,2024-09-16,Alive,1
+S13-21,1106,Canavalia,sp.,1,13,21,Climber,Indeterminate twining,2024-06-17,2024-09-08,83.0,2024-10-07,Alive,1
+S20-20,1106,Canavalia,sp.,2,20,20,Climber,Indeterminate twining,2024-06-17,2024-08-27,71.0,2024-10-07,Alive,1
+S33-11,1106,Canavalia,sp.,3,33,11,Climber,Indeterminate twining,2024-06-17,2024-08-13,57.0,2024-10-07,Alive,1
+S29-19,1107,Clitoria,ternatea,1,29,19,Climber,Determinate twining,2024-06-17,2024-07-22,35.0,2024-08-27,Alive,1
+S16-8,1107,Clitoria,ternatea,2,16,8,Climber,Determinate twining,2024-06-17,2024-07-26,39.0,2024-08-27,Alive,1
+S31-22,1107,Clitoria,ternatea,3,31,22,Climber,Determinate twining,2024-06-17,2024-07-29,42.0,2024-08-27,Alive,1
+S15-6,1108,Desmodium,cinereum,1,15,6,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S20-11,1108,Desmodium,cinereum,2,20,11,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S7-12,1108,Desmodium,cinereum,3,7,12,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S19-10,1109,Desmodium,velutinum,1,19,10,Shrub,Semi-erect,2024-06-24,2024-11-03,132.0,2025-01-13,Alive,1
+S10-3,1109,Desmodium,velutinum,2,10,3,Shrub,Semi-erect,2024-06-24,2024-11-12,141.0,2025-01-13,Alive,1
+S25-18,1109,Desmodium,velutinum,3,25,18,Shrub,Semi-erect,2024-06-24,2024-11-12,141.0,2025-01-13,Alive,1
+S35-25,1110,Desmodium,cinereum,1,35,25,Shrub,Semi-erect,2024-06-24,2024-09-19,87.0,2024-10-07,Alive,1
+S12-22,1110,Desmodium,cinereum,2,12,22,Shrub,Semi-erect,2024-06-24,2024-08-30,67.0,2024-10-07,Alive,1
+S7-18,1110,Desmodium,cinereum,3,7,18,Shrub,Semi-erect,2024-06-24,2024-09-28,96.0,2024-10-07,Alive,1
+S26-6,1111,Indigofera,suffruticosa,1,26,6,Herbaceous,Erect,2024-07-01,2024-08-12,42.0,2024-09-04,Alive,1
+S3-4,1111,Indigofera,suffruticosa,2,3,4,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S13-36,1111,Indigofera,suffruticosa,3,13,36,Herbaceous,Erect,2024-07-01,2024-08-23,53.0,2024-09-04,Alive,1
+S35-17,1112,Lablab,purpureus,1,35,17,Climber,Indeterminate twining,2024-06-17,2024-09-24,99.0,2025-01-13,Alive,1
+S36-7,1112,Lablab,purpureus,2,36,7,Climber,Indeterminate twining,2024-06-17,2024-09-24,99.0,2025-01-13,Alive,1
+S19-30,1112,Lablab,purpureus,3,19,30,Climber,Indeterminate twining,2024-06-17,2024-09-03,78.0,2025-01-13,Alive,1
+S3-14,1113,Indigofera,suffruticosa,1,3,14,Herbaceous,Semi-erect,2024-07-01,2024-08-10,40.0,2024-09-16,Alive,1
+S26-9,1113,Indigofera,suffruticosa,2,26,9,Herbaceous,Semi-erect,2024-07-01,2024-08-26,56.0,2024-09-16,Alive,1
+S36-1,1113,Indigofera,suffruticosa,3,36,1,Herbaceous,Semi-erect,2024-07-01,2024-09-03,64.0,2024-09-16,Alive,1
+S19-7,1114,Crotalaria,pallida,1,19,7,Herbaceous,Semi-erect,2024-07-01,2024-08-20,50.0,2024-10-07,Alive,1
+S2-33,1114,Crotalaria,pallida,2,2,33,Herbaceous,Semi-erect,2024-07-01,2024-09-07,68.0,2024-10-07,Alive,1
+S29-20,1114,Crotalaria,pallida,3,29,20,Herbaceous,Semi-erect,2024-07-01,2024-08-04,34.0,2024-10-07,Alive,1
+S35-16,1115,Desmodium,velutinum,1,35,16,Shrub,Semi-erect,2024-06-24,2024-12-19,178.0,2025-01-13,Alive,1
+S7-10,1115,Desmodium,velutinum,2,7,10,Shrub,Semi-erect,2024-06-24,2024-11-25,154.0,2025-01-13,Alive,1
+S5-13,1115,Desmodium,velutinum,3,5,13,Shrub,Semi-erect,2024-06-24,2024-11-22,151.0,2025-01-13,Alive,1
+S26-10,1116,Alysicarpus,rugosus,1,26,10,Herbaceous,Semi-erect,2024-07-01,2024-08-07,37.0,2024-09-10,Alive,1
+S13-30,1116,Alysicarpus,rugosus,2,13,30,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S2-6,1116,Alysicarpus,rugosus,3,2,6,Herbaceous,Semi-erect,2024-07-01,2024-09-02,63.0,2024-09-10,Alive,1
+S12-13,1117,Alysicarpus,rugosus,1,12,13,Herbaceous,Semi-erect,2024-07-01,2024-08-06,36.0,2024-09-04,Alive,1
+S20-8,1117,Alysicarpus,rugosus,2,20,8,Herbaceous,Semi-erect,2024-07-01,2024-08-04,34.0,2024-09-04,Alive,1
+S21-8,1117,Alysicarpus,rugosus,3,21,8,Herbaceous,Semi-erect,2024-07-01,2024-08-04,34.0,2024-09-04,Alive,1
+S5-15,1118,Desmodium,oblongum,1,5,15,Shrub,Semi-erect,2024-06-24,2024-12-02,161.0,2025-03-10,Alive,1
+S36-12,1118,Desmodium,oblongum,2,36,12,Shrub,Semi-erect,2024-06-24,2024-11-20,149.0,2025-03-10,Alive,1
+S7-7,1118,Desmodium,oblongum,3,7,7,Shrub,Semi-erect,2024-06-24,2024-12-01,160.0,2025-03-10,Alive,1
+S12-11,1119,Lablab,purpureus,1,12,11,Climber,Indeterminate twining,2024-06-17,2024-09-05,80.0,2025-02-07,Alive,1
+S6-21,1119,Lablab,purpureus,2,6,21,Climber,Indeterminate twining,2024-06-17,2024-09-18,93.0,2025-02-07,Alive,1
+S31-15,1119,Lablab,purpureus,3,31,15,Climber,Indeterminate twining,2024-06-17,2024-09-04,79.0,2025-02-07,Alive,1
+S16-35,1120,Galactia,latisiliqua,1,16,35,Climber,Determinate twining,2024-06-17,2024-09-24,99.0,2024-11-12,Alive,1
+S9-15,1120,Galactia,latisiliqua,2,9,15,Climber,Determinate twining,2024-06-17,2024-09-03,78.0,2024-11-12,Alive,1
+S4-17,1120,Galactia,latisiliqua,3,4,17,Climber,Determinate twining,2024-06-17,2024-09-05,80.0,2024-11-12,Alive,1
+S20-21,1121,Chamaecrista,rotundifolia,1,20,21,Herbaceous,Semi-erect,2024-07-01,2024-10-01,92.0,2025-01-13,Alive,1
+S20-4,1121,Chamaecrista,rotundifolia,2,20,4,Herbaceous,Semi-erect,2024-07-01,2024-09-25,86.0,2025-01-13,Alive,1
+S19-8,1121,Chamaecrista,rotundifolia,3,19,8,Herbaceous,Semi-erect,2024-07-01,2024-09-14,75.0,2025-01-13,Alive,1
+S3-12,1122,Alysicarpus,rugosus,1,3,12,Herbaceous,Semi-erect,2024-07-01,2024-08-26,56.0,2024-09-04,Alive,1
+S9-20,1122,Alysicarpus,rugosus,2,9,20,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-04,Alive,1
+S16-6,1122,Alysicarpus,rugosus,3,16,6,Herbaceous,Semi-erect,2024-07-01,2024-08-19,49.0,2024-09-04,Alive,1
+S35-30,1123,Desmanthus,pubescens,1,35,30,Shrub,Semi-erect,2024-06-24,2024-08-27,64.0,2024-08-27,Alive,1
+S25-23,1123,Desmanthus,pubescens,2,25,23,Shrub,Semi-erect,2024-06-24,2024-07-27,33.0,2024-08-27,Alive,1
+S15-8,1123,Desmanthus,pubescens,3,15,8,Shrub,Semi-erect,2024-06-24,2024-08-07,44.0,2024-08-27,Alive,1
+S14-11,1124,Alysicarpus,ovalifolius,1,14,11,Herbaceous,Creeping,2024-07-01,2024-09-13,74.0,2024-09-16,Alive,1
+S15-20,1124,Alysicarpus,ovalifolius,2,15,20,Herbaceous,Creeping,2024-07-01,2024-09-19,80.0,2024-09-16,Alive,1
+S34-6,1124,Alysicarpus,ovalifolius,3,34,6,Herbaceous,Creeping,2024-07-01,2024-09-16,77.0,2024-09-16,Alive,1
+S16-1,1125,Desmodium,strigillosum,1,16,1,Herbaceous,Prostrate,2024-07-01,2024-12-03,155.0,2025-03-10,Alive,1
+S3-13,1125,Desmodium,strigillosum,2,3,13,Herbaceous,Prostrate,2024-07-01,2024-11-18,140.0,2025-03-10,Alive,1
+S1-20,1125,Desmodium,strigillosum,3,1,20,Herbaceous,Prostrate,2024-07-01,2024-11-15,137.0,2025-03-10,Alive,1
+S16-26,1126,Galactia,striata,1,16,26,Climber,,2024-06-17,,,2024-10-07,Dead,0
+S18-16,1126,Galactia,striata,2,18,16,Climber,Determinate twining,2024-06-17,2024-08-24,68.0,2024-10-07,Alive,1
+S21-31,1126,Galactia,striata,3,21,31,Climber,Determinate twining,2024-06-17,2024-09-21,96.0,2024-10-07,Alive,1
+S6-4,1127,Indigofera,suffruticosa,1,6,4,Herbaceous,Semi-erect,2024-07-01,2024-08-18,48.0,2024-10-07,Alive,1
+S31-11,1127,Indigofera,suffruticosa,2,31,11,Herbaceous,Semi-erect,2024-07-01,2024-08-02,32.0,2024-10-07,Alive,1
+S29-9,1127,Indigofera,suffruticosa,3,29,9,Herbaceous,Semi-erect,2024-07-01,2024-08-19,49.0,2024-10-07,Alive,1
+S7-11,1128,Centrosema,brasilianum,1,7,11,Climber,Indeterminate twining,2024-06-17,2024-08-21,65.0,2024-10-07,Alive,1
+S4-7,1128,Centrosema,brasilianum,2,4,7,Climber,Indeterminate twining,2024-06-17,2024-08-22,66.0,2024-10-07,Alive,1
+S24-6,1128,Centrosema,brasilianum,3,24,6,Climber,Indeterminate twining,2024-06-17,2024-08-31,75.0,2024-10-07,Alive,1
+S17-7,1129,Aeschynomene,sensitiva,1,17,7,Herbaceous,Semi-erect,2024-07-01,2025-01-31,214.0,2025-03-10,Alive,1
+S21-36,1129,Aeschynomene,sensitiva,2,21,36,Herbaceous,Semi-erect,2024-07-01,2025-01-19,202.0,2025-03-10,Alive,1
+S25-15,1129,Aeschynomene,sensitiva,3,25,15,Herbaceous,Semi-erect,2024-07-01,2025-01-23,206.0,2025-03-10,Alive,1
+S36-9,1130,Clitoria,ternatea,1,36,9,Climber,Determinate twining,2024-06-17,2024-09-14,89.0,2024-09-16,Alive,1
+S31-4,1130,Clitoria,ternatea,2,31,4,Climber,Determinate twining,2024-06-17,2024-08-20,64.0,2024-09-16,Alive,1
+S32-2,1130,Clitoria,ternatea,3,32,2,Climber,Determinate twining,2024-06-17,2024-08-27,71.0,2024-09-16,Alive,1
+S18-8,1131,Crotalaria,incana,1,18,8,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S17-12,1131,Crotalaria,incana,2,17,12,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S30-7,1131,Crotalaria,incana,3,30,7,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S15-10,1132,Centrosema,molle,1,15,10,Climber,Indeterminate twining,2024-06-17,2024-10-25,130.0,2025-01-13,Alive,1
+S23-5,1132,Centrosema,molle,2,23,5,Climber,Indeterminate twining,2024-06-17,2024-11-19,155.0,2025-01-13,Alive,1
+S8-35,1132,Centrosema,molle,3,8,35,Climber,,2024-06-17,,,2025-01-13,Dead,0
+S5-9,1133,Desmodium,strigillosum,1,5,9,Herbaceous,Prostrate,2024-07-01,2024-11-08,130.0,2025-01-13,Alive,1
+S14-17,1133,Desmodium,strigillosum,2,14,17,Herbaceous,Prostrate,2024-07-01,2024-10-31,122.0,2025-01-13,Alive,1
+S13-1,1133,Desmodium,strigillosum,3,13,1,Herbaceous,Prostrate,2024-07-01,2024-11-24,146.0,2025-01-13,Alive,1
+S16-10,1134,Canavalia,brasiliensis,1,16,10,Climber,Indeterminate twining,2024-06-17,2024-09-22,97.0,2025-01-13,Alive,1
+S30-3,1134,Canavalia,brasiliensis,2,30,3,Climber,Indeterminate twining,2024-06-17,2024-09-19,94.0,2025-01-13,Alive,1
+S31-18,1134,Canavalia,brasiliensis,3,31,18,Climber,Indeterminate twining,2024-06-17,2024-09-09,84.0,2025-01-13,Alive,1
+S29-4,1135,Dioclea,holtiana,1,29,4,Climber,Determinate twining,2024-06-17,2025-01-19,216.0,2025-03-10,Alive,1
+S11-1,1135,Dioclea,holtiana,2,11,1,Climber,Determinate twining,2024-06-17,2025-02-03,231.0,2025-03-10,Alive,1
+S10-18,1135,Dioclea,holtiana,3,10,18,Climber,Determinate twining,2024-06-17,2025-02-01,229.0,2025-03-10,Alive,1
+S19-6,1136,Desmodium,cinereum,1,19,6,Shrub,Semi-erect,2024-06-24,2024-09-06,74.0,2024-10-07,Alive,1
+S5-12,1136,Desmodium,cinereum,2,5,12,Shrub,Semi-erect,2024-06-24,2024-09-02,70.0,2024-10-07,Alive,1
+S9-3,1136,Desmodium,cinereum,3,9,3,Shrub,Semi-erect,2024-06-24,2024-08-26,63.0,2024-10-07,Alive,1
+S33-7,1137,Indigofera,hirsuta,1,33,7,Herbaceous,Semi-erect,2024-07-01,2024-08-09,39.0,2024-08-27,Alive,1
+S21-13,1137,Indigofera,hirsuta,2,21,13,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S23-21,1137,Indigofera,hirsuta,3,23,21,Herbaceous,Semi-erect,2024-07-01,2024-08-27,57.0,2024-08-27,Alive,1
+S33-6,1138,Crotalaria,incana,1,33,6,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S27-5,1138,Crotalaria,incana,2,27,5,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S34-22,1138,Crotalaria,incana,3,34,22,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S32-9,1139,Centrosema,acutifolium,1,32,9,Climber,Indeterminate twining,2024-06-17,2024-09-22,97.0,2024-11-12,Alive,1
+S1-12,1139,Centrosema,acutifolium,2,1,12,Climber,Indeterminate twining,2024-06-17,2024-08-31,75.0,2024-11-12,Alive,1
+S1-17,1139,Centrosema,acutifolium,3,1,17,Climber,Indeterminate twining,2024-06-17,2024-09-12,87.0,2024-11-12,Alive,1
+S8-12,1140,Aeschynomene,indica,1,8,12,Herbaceous,Prostrate,2024-07-01,2024-08-13,43.0,2024-08-27,Alive,1
+S16-33,1140,Aeschynomene,indica,2,16,33,Herbaceous,Prostrate,2024-07-01,2024-08-04,34.0,2024-08-27,Alive,1
+S32-32,1140,Aeschynomene,indica,3,32,32,Herbaceous,Prostrate,2024-07-01,2024-08-03,33.0,2024-08-27,Alive,1
+S6-16,1141,Centrosema,brasilianum,1,6,16,Climber,Indeterminate twining,2024-06-17,2024-08-27,71.0,2024-10-07,Alive,1
+S21-2,1141,Centrosema,brasilianum,2,21,2,Climber,Indeterminate twining,2024-06-17,2024-08-23,67.0,2024-10-07,Alive,1
+S20-6,1141,Centrosema,brasilianum,3,20,6,Climber,Indeterminate twining,2024-06-17,2024-09-01,76.0,2024-10-07,Alive,1
+S29-28,1142,Desmanthus,virgatus,1,29,28,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S29-12,1142,Desmanthus,virgatus,2,29,12,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S2-31,1142,Desmanthus,virgatus,3,2,31,Shrub,Semi-erect,2024-06-24,2024-08-08,45.0,2024-08-27,Alive,1
+S33-4,1143,Crotalaria,pallida,1,33,4,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S5-23,1143,Crotalaria,pallida,2,5,23,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-04,Alive,1
+S1-13,1143,Crotalaria,pallida,3,1,13,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S35-8,1144,Desmodium,cajanifolium,1,35,8,Shrub,Erect,2024-06-24,2025-01-09,199.0,2025-03-10,Alive,1
+S31-7,1144,Desmodium,cajanifolium,2,31,7,Shrub,Erect,2024-06-24,2025-01-28,218.0,2025-03-10,Alive,1
+S27-3,1144,Desmodium,cajanifolium,3,27,3,Shrub,Erect,2024-06-24,2025-01-26,216.0,2025-03-10,Alive,1
+S33-5,1145,Clitoria,ternatea,1,33,5,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-09-04,Alive,1
+S5-29,1145,Clitoria,ternatea,2,5,29,Climber,Determinate twining,2024-06-17,2024-08-20,64.0,2024-09-04,Alive,1
+S8-30,1145,Clitoria,ternatea,3,8,30,Climber,Determinate twining,2024-06-17,2024-09-11,86.0,2024-09-04,Alive,1
+S28-3,1146,Clitoria,ternatea,1,28,3,Climber,Determinate twining,2024-06-17,2024-09-20,95.0,2024-09-10,Alive,1
+S22-12,1146,Clitoria,ternatea,2,22,12,Climber,Determinate twining,2024-06-17,2024-08-28,72.0,2024-09-10,Alive,1
+S12-10,1146,Clitoria,ternatea,3,12,10,Climber,Determinate twining,2024-06-17,2024-09-05,80.0,2024-09-10,Alive,1
+S15-17,1147,Chamaecrista,nictitans,1,15,17,Herbaceous,Erect,2024-07-01,2024-08-05,35.0,2024-09-10,Alive,1
+S10-14,1147,Chamaecrista,nictitans,2,10,14,Herbaceous,Erect,2024-07-01,2024-08-23,53.0,2024-09-10,Alive,1
+S23-11,1147,Chamaecrista,nictitans,3,23,11,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S31-13,1148,Crotalaria,incana,1,31,13,Herbaceous,Erect,2024-07-01,2024-08-01,31.0,2024-08-27,Alive,1
+S28-16,1148,Crotalaria,incana,2,28,16,Herbaceous,Erect,2024-07-01,2024-08-06,36.0,2024-08-27,Alive,1
+S5-8,1148,Crotalaria,incana,3,5,8,Herbaceous,Erect,2024-07-01,2024-08-01,31.0,2024-08-27,Alive,1
+S22-9,1149,Crotalaria,juncea,1,22,9,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S28-19,1149,Crotalaria,juncea,2,28,19,Herbaceous,Erect,2024-07-01,2024-08-14,44.0,2024-09-10,Alive,1
+S28-4,1149,Crotalaria,juncea,3,28,4,Herbaceous,Erect,2024-07-01,2024-09-11,72.0,2024-09-10,Alive,1
+S5-2,1150,Alysicarpus,rugosus,1,5,2,Herbaceous,Prostrate,2024-07-01,2024-08-25,55.0,2024-09-04,Alive,1
+S1-21,1150,Alysicarpus,rugosus,2,1,21,Herbaceous,Prostrate,2024-07-01,2024-09-03,64.0,2024-09-04,Alive,1
+S29-22,1150,Alysicarpus,rugosus,3,29,22,Herbaceous,Prostrate,2024-07-01,2024-08-27,57.0,2024-09-04,Alive,1
+S26-12,1151,Centrosema,molle,1,26,12,Climber,Determinate twining,2024-06-17,2024-08-16,60.0,2025-01-13,Alive,1
+S31-9,1151,Centrosema,molle,2,31,9,Climber,Determinate twining,2024-06-17,2024-09-03,78.0,2025-01-13,Alive,1
+S30-6,1151,Centrosema,molle,3,30,6,Climber,Determinate twining,2024-06-17,2024-08-13,57.0,2025-01-13,Alive,1
+S4-11,1152,Centrosema,macrocarpum,1,4,11,Climber,Indeterminate twining,2024-06-17,2024-11-14,150.0,2025-03-10,Alive,1
+S2-22,1152,Centrosema,macrocarpum,2,2,22,Climber,Indeterminate twining,2024-06-17,2024-10-18,123.0,2025-03-10,Alive,1
+S14-3,1152,Centrosema,macrocarpum,3,14,3,Climber,Indeterminate twining,2024-06-17,2024-10-11,116.0,2025-03-10,Alive,1
+S36-13,1153,Crotalaria,paulina,1,36,13,Herbaceous,Semi-erect,2024-07-01,2024-09-03,64.0,2025-01-13,Alive,1
+S26-16,1153,Crotalaria,paulina,2,26,16,Herbaceous,Semi-erect,2024-07-01,2024-08-17,47.0,2025-01-13,Alive,1
+S32-30,1153,Crotalaria,paulina,3,32,30,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2025-01-13,Alive,1
+S7-2,1154,Desmodium,incanum,1,7,2,Herbaceous,Semi-erect,2024-07-01,2024-10-11,102.0,2025-01-13,Alive,1
+S13-31,1154,Desmodium,incanum,2,13,31,Herbaceous,Semi-erect,2024-07-01,2024-09-26,87.0,2025-01-13,Alive,1
+S14-10,1154,Desmodium,incanum,3,14,10,Herbaceous,Semi-erect,2024-07-01,2024-09-27,88.0,2025-01-13,Alive,1
+S20-15,1155,Aeschynomene,histrix,1,20,15,Herbaceous,Semi-erect,2024-07-01,2024-10-10,101.0,2025-01-13,Alive,1
+S5-28,1155,Aeschynomene,histrix,2,5,28,Herbaceous,,2024-07-01,,,2025-01-13,Dead,0
+S13-37,1155,Aeschynomene,histrix,3,13,37,Herbaceous,Semi-erect,2024-07-01,2024-10-09,100.0,2025-01-13,Alive,1
+S15-12,1156,Desmanthus,bicornutus,1,15,12,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-10-07,Alive,1
+S26-18,1156,Desmanthus,bicornutus,2,26,18,Shrub,Semi-erect,2024-06-24,2024-08-29,66.0,2024-10-07,Alive,1
+S11-27,1156,Desmanthus,bicornutus,3,11,27,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-10-07,Alive,1
+S21-5,1157,Centrosema,molle,1,21,5,Climber,Indeterminate twining,2024-06-17,2024-09-09,84.0,2025-01-13,Alive,1
+S5-22,1157,Centrosema,molle,2,5,22,Climber,Indeterminate twining,2024-06-17,2024-09-01,76.0,2025-01-13,Alive,1
+S21-38,1157,Centrosema,molle,3,21,38,Climber,,2024-06-17,,,2025-01-13,Dead,0
+S2-16,1158,Desmodium,velutinum,1,2,16,Shrub,Semi-erect,2024-06-24,2024-11-23,152.0,2025-02-07,Alive,1
+S25-14,1158,Desmodium,velutinum,2,25,14,Shrub,Semi-erect,2024-06-24,2024-12-07,166.0,2025-02-07,Alive,1
+S4-2,1158,Desmodium,velutinum,3,4,2,Shrub,Semi-erect,2024-06-24,2024-11-27,156.0,2025-02-07,Alive,1
+S18-1,1159,Crotalaria,pallida,1,18,1,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S22-16,1159,Crotalaria,pallida,2,22,16,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S18-11,1159,Crotalaria,pallida,3,18,11,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S19-9,1160,Alysicarpus,vaginalis,1,19,9,Herbaceous,Creeping,2024-07-01,2024-08-23,53.0,2024-10-07,Alive,1
+S9-8,1160,Alysicarpus,vaginalis,2,9,8,Herbaceous,Creeping,2024-07-01,2024-08-13,43.0,2024-10-07,Alive,1
+S35-21,1160,Alysicarpus,vaginalis,3,35,21,Herbaceous,Creeping,2024-07-01,2024-09-09,70.0,2024-10-07,Alive,1
+S5-20,1161,Centrosema,brasilianum,1,5,20,Climber,Determinate twining,2024-06-17,2024-10-03,108.0,2024-09-16,Alive,1
+S18-10,1161,Centrosema,brasilianum,2,18,10,Climber,Determinate twining,2024-06-17,2024-10-13,118.0,2024-09-16,Alive,1
+S2-29,1161,Centrosema,brasilianum,3,2,29,Climber,Determinate twining,2024-06-17,2024-10-23,128.0,2024-09-16,Alive,1
+S3-19,1162,Clitoria,ternatea,1,3,19,Climber,Determinate twining,2024-06-17,2024-08-13,57.0,2024-10-07,Alive,1
+S15-7,1162,Clitoria,ternatea,2,15,7,Climber,Determinate twining,2024-06-17,2024-08-11,55.0,2024-10-07,Alive,1
+S1-6,1162,Clitoria,ternatea,3,1,6,Climber,Determinate twining,2024-06-17,2024-08-08,52.0,2024-10-07,Alive,1
+S8-2,1163,Canavalia,sp.,1,8,2,Climber,Indeterminate twining,2024-06-17,2024-08-05,49.0,2024-09-16,Alive,1
+S16-29,1163,Canavalia,sp.,2,16,29,Climber,Indeterminate twining,2024-06-17,2024-09-27,102.0,2024-09-16,Alive,1
+S2-19,1163,Canavalia,sp.,3,2,19,Climber,Indeterminate twining,2024-06-17,2024-09-07,82.0,2024-09-16,Alive,1
+S21-26,1164,Desmodium,velutinum,1,21,26,Shrub,,2024-06-24,,,2025-02-07,Dead,0
+S8-15,1164,Desmodium,velutinum,2,8,15,Shrub,Creeping,2024-06-24,2024-12-16,175.0,2025-02-07,Alive,1
+S2-27,1164,Desmodium,velutinum,3,2,27,Shrub,Creeping,2024-06-24,2025-01-06,196.0,2025-02-07,Alive,1
+S22-10,1165,Desmodium,velutinum,1,22,10,Shrub,Creeping,2024-06-24,2024-12-30,189.0,2025-02-07,Alive,1
+S2-3,1165,Desmodium,velutinum,2,2,3,Shrub,Creeping,2024-06-24,2025-01-10,200.0,2025-02-07,Alive,1
+S13-11,1165,Desmodium,velutinum,3,13,11,Shrub,Creeping,2024-06-24,2025-01-07,197.0,2025-02-07,Alive,1
+S29-34,1166,Calopogonium,caeruleum,1,29,34,Climber,Indeterminate twining,2024-06-17,2024-12-08,174.0,2025-01-13,Alive,1
+S22-15,1166,Calopogonium,caeruleum,2,22,15,Climber,Indeterminate twining,2024-06-17,2024-11-26,162.0,2025-01-13,Alive,1
+S35-1,1166,Calopogonium,caeruleum,3,35,1,Climber,Indeterminate twining,2024-06-17,2024-11-30,166.0,2025-01-13,Alive,1
+S17-15,1167,Desmodium,velutinum,1,17,15,Shrub,Semi-erect,2024-06-24,2024-12-29,188.0,2025-02-07,Alive,1
+S15-1,1167,Desmodium,velutinum,2,15,1,Shrub,Semi-erect,2024-06-24,2025-01-18,208.0,2025-02-07,Alive,1
+S31-14,1167,Desmodium,velutinum,3,31,14,Shrub,Semi-erect,2024-06-24,2025-01-02,192.0,2025-02-07,Alive,1
+S2-21,1168,Clitoria,ternatea,1,2,21,Climber,Determinate twining,2024-06-17,2024-08-15,59.0,2024-09-04,Alive,1
+S32-16,1168,Clitoria,ternatea,2,32,16,Climber,Determinate twining,2024-06-17,2024-08-18,62.0,2024-09-04,Alive,1
+S26-8,1168,Clitoria,ternatea,3,26,8,Climber,Determinate twining,2024-06-17,2024-07-27,40.0,2024-09-04,Alive,1
+S16-22,1169,Centrosema,plumieri,1,16,22,Climber,Determinate twining,2024-06-17,2024-11-04,140.0,2025-01-13,Alive,1
+S5-19,1169,Centrosema,plumieri,2,5,19,Climber,Determinate twining,2024-06-17,2024-11-14,150.0,2025-01-13,Alive,1
+S29-36,1169,Centrosema,plumieri,3,29,36,Climber,Determinate twining,2024-06-17,2024-11-02,138.0,2025-01-13,Alive,1
+S1-15,1170,Indigofera,spicata,1,1,15,Herbaceous,Creeping,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S34-20,1170,Indigofera,spicata,2,34,20,Herbaceous,Creeping,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S16-39,1170,Indigofera,spicata,3,16,39,Herbaceous,Creeping,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S11-11,1171,Canavalia,brasiliensis,1,11,11,Climber,Determinate twining,2024-06-17,2024-09-17,92.0,2025-01-13,Alive,1
+S36-4,1171,Canavalia,brasiliensis,2,36,4,Climber,,2024-06-17,,,2025-01-13,Dead,0
+S36-15,1171,Canavalia,brasiliensis,3,36,15,Climber,Determinate twining,2024-06-17,2024-10-20,125.0,2025-01-13,Alive,1
+S13-39,1172,Desmanthus,pernambucanus,1,13,39,Shrub,Semi-erect,2024-06-24,2024-08-02,39.0,2024-08-27,Alive,1
+S16-13,1172,Desmanthus,pernambucanus,2,16,13,Shrub,Semi-erect,2024-06-24,2024-08-19,56.0,2024-08-27,Alive,1
+S20-9,1172,Desmanthus,pernambucanus,3,20,9,Shrub,Semi-erect,2024-06-24,2024-09-13,81.0,2024-08-27,Alive,1
+S17-11,1173,Indigofera,suffruticosa,1,17,11,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S2-11,1173,Indigofera,suffruticosa,2,2,11,Herbaceous,Semi-erect,2024-07-01,2024-09-05,66.0,2024-09-16,Alive,1
+S2-1,1173,Indigofera,suffruticosa,3,2,1,Herbaceous,Semi-erect,2024-07-01,2024-08-24,54.0,2024-09-16,Alive,1
+S32-10,1174,Alysicarpus,rugosus,1,32,10,Herbaceous,Semi-erect,2024-07-01,2024-08-21,51.0,2024-09-04,Alive,1
+S4-18,1174,Alysicarpus,rugosus,2,4,18,Herbaceous,Semi-erect,2024-07-01,2024-09-05,66.0,2024-09-04,Alive,1
+S16-38,1174,Alysicarpus,rugosus,3,16,38,Herbaceous,Semi-erect,2024-07-01,2024-08-04,34.0,2024-09-04,Alive,1
+S6-1,1175,Canavalia,sp.,1,6,1,Climber,Indeterminate twining,2024-06-17,2024-08-28,72.0,2024-10-07,Alive,1
+S7-22,1175,Canavalia,sp.,2,7,22,Climber,Indeterminate twining,2024-06-17,2024-09-15,90.0,2024-10-07,Alive,1
+S18-14,1175,Canavalia,sp.,3,18,14,Climber,Indeterminate twining,2024-06-17,2024-08-07,51.0,2024-10-07,Alive,1
+S35-35,1176,Stylosanthes,guianensis,1,35,35,Herbaceous,Prostrate,2024-07-01,2024-11-17,139.0,2025-01-13,Alive,1
+S16-14,1176,Stylosanthes,guianensis,2,16,14,Herbaceous,Prostrate,2024-07-01,2024-11-19,141.0,2025-01-13,Alive,1
+S3-3,1176,Stylosanthes,guianensis,3,3,3,Herbaceous,Prostrate,2024-07-01,2024-11-21,143.0,2025-01-13,Alive,1
+S29-18,1177,Stylosanthes,scabra,1,29,18,Herbaceous,Semi-erect,2024-07-01,2024-08-06,36.0,2024-09-16,Alive,1
+S29-1,1177,Stylosanthes,scabra,2,29,1,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S36-2,1177,Stylosanthes,scabra,3,36,2,Herbaceous,Semi-erect,2024-07-01,2024-08-01,31.0,2024-09-16,Alive,1
+S36-6,1178,Desmanthus,pernambucanus,1,36,6,Shrub,Semi-erect,2024-06-24,2024-08-25,62.0,2024-08-27,Alive,1
+S10-9,1178,Desmanthus,pernambucanus,2,10,9,Shrub,Semi-erect,2024-06-24,2024-07-29,35.0,2024-08-27,Alive,1
+S19-32,1178,Desmanthus,pernambucanus,3,19,32,Shrub,Semi-erect,2024-06-24,2024-08-09,46.0,2024-08-27,Alive,1
+S9-18,1179,Chamaecrista,nictitans,1,9,18,Herbaceous,Erect,2024-07-01,2024-08-11,41.0,2024-09-10,Alive,1
+S34-1,1179,Chamaecrista,nictitans,2,34,1,Herbaceous,Erect,2024-07-01,2024-08-26,56.0,2024-09-10,Alive,1
+S5-27,1179,Chamaecrista,nictitans,3,5,27,Herbaceous,Erect,2024-07-01,2024-08-17,47.0,2024-09-10,Alive,1
+S35-22,1180,Desmodium,cajanifolium,1,35,22,Shrub,,2024-06-24,,,2025-03-10,Dead,0
+S32-31,1180,Desmodium,cajanifolium,2,32,31,Shrub,Erect,2024-06-24,2024-12-11,170.0,2025-03-10,Alive,1
+S14-4,1180,Desmodium,cajanifolium,3,14,4,Shrub,Erect,2024-06-24,2024-11-13,142.0,2025-03-10,Alive,1
+S8-38,1181,Desmanthus,virgatus,1,8,38,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S10-17,1181,Desmanthus,virgatus,2,10,17,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S33-12,1181,Desmanthus,virgatus,3,33,12,Shrub,Semi-erect,2024-06-24,2024-08-09,46.0,2024-08-27,Alive,1
+S18-6,1182,Chamaecrista,rotundifolia,1,18,6,Herbaceous,Semi-erect,2024-07-01,2024-09-30,91.0,2025-01-13,Alive,1
+S22-8,1182,Chamaecrista,rotundifolia,2,22,8,Herbaceous,Semi-erect,2024-07-01,2024-10-06,97.0,2025-01-13,Alive,1
+S34-18,1182,Chamaecrista,rotundifolia,3,34,18,Herbaceous,,2024-07-01,,,2025-01-13,Dead,0
+S15-19,1183,Galactia,striata,1,15,19,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-10-07,Alive,1
+S28-17,1183,Galactia,striata,2,28,17,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-10-07,Alive,1
+S8-16,1183,Galactia,striata,3,8,16,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-10-07,Alive,1
+S4-19,1184,Alysicarpus,vaginalis,1,4,19,Herbaceous,Creeping,2024-07-01,2024-08-26,56.0,2024-10-07,Alive,1
+S3-17,1184,Alysicarpus,vaginalis,2,3,17,Herbaceous,Creeping,2024-07-01,2024-08-27,57.0,2024-10-07,Alive,1
+S27-6,1184,Alysicarpus,vaginalis,3,27,6,Herbaceous,Creeping,2024-07-01,2024-08-25,55.0,2024-10-07,Alive,1
+S22-4,1185,Stylosanthes,scabra,1,22,4,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S21-32,1185,Stylosanthes,scabra,2,21,32,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S7-15,1185,Stylosanthes,scabra,3,7,15,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S4-22,1186,Crotalaria,sagittalis,1,4,22,Herbaceous,Semi-erect,2024-07-01,2024-09-09,70.0,2025-01-13,Alive,1
+S4-4,1186,Crotalaria,sagittalis,2,4,4,Herbaceous,Semi-erect,2024-07-01,2024-09-12,73.0,2025-01-13,Alive,1
+S13-26,1186,Crotalaria,sagittalis,3,13,26,Herbaceous,Semi-erect,2024-07-01,2024-09-12,73.0,2025-01-13,Alive,1
+S2-20,1187,Desmanthus,pernambucanus,1,2,20,Shrub,Semi-erect,2024-06-24,2024-08-08,45.0,2024-08-27,Alive,1
+S16-37,1187,Desmanthus,pernambucanus,2,16,37,Shrub,Semi-erect,2024-06-24,2024-08-10,47.0,2024-08-27,Alive,1
+S14-2,1187,Desmanthus,pernambucanus,3,14,2,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S13-2,1188,Dioclea,holtiana,1,13,2,Climber,Determinate twining,2024-06-17,2025-02-19,247.0,2025-03-10,Alive,1
+S17-4,1188,Dioclea,holtiana,2,17,4,Climber,Determinate twining,2024-06-17,2025-02-23,251.0,2025-03-10,Alive,1
+S19-23,1188,Dioclea,holtiana,3,19,23,Climber,Determinate twining,2024-06-17,2025-02-22,250.0,2025-03-10,Alive,1
+S15-2,1189,Dioclea,sericea,1,15,2,Climber,Determinate twining,2024-06-17,2024-12-19,185.0,2025-03-10,Alive,1
+S28-7,1189,Dioclea,sericea,2,28,7,Climber,Determinate twining,2024-06-17,2024-12-21,187.0,2025-03-10,Alive,1
+S25-34,1189,Dioclea,sericea,3,25,34,Climber,Determinate twining,2024-06-17,2024-11-17,153.0,2025-03-10,Alive,1
+S2-39,1190,Centrosema,acutifolium,1,2,39,Climber,Indeterminate twining,2024-06-17,2024-08-18,62.0,2024-11-12,Alive,1
+S13-24,1190,Centrosema,acutifolium,2,13,24,Climber,Indeterminate twining,2024-06-17,2024-09-14,89.0,2024-11-12,Alive,1
+S29-35,1190,Centrosema,acutifolium,3,29,35,Climber,Indeterminate twining,2024-06-17,2024-08-17,61.0,2024-11-12,Alive,1
+S18-15,1191,Crotalaria,pallida,1,18,15,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-10-07,Alive,1
+S8-25,1191,Crotalaria,pallida,2,8,25,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-10-07,Alive,1
+S2-4,1191,Crotalaria,pallida,3,2,4,Herbaceous,Semi-erect,2024-07-01,2024-08-01,31.0,2024-10-07,Alive,1
+S7-14,1192,Indigofera,lespedezioides,1,7,14,Herbaceous,Semi-erect,2024-07-01,2024-08-24,54.0,2024-09-16,Alive,1
+S21-21,1192,Indigofera,lespedezioides,2,21,21,Herbaceous,Semi-erect,2024-07-01,2024-09-10,71.0,2024-09-16,Alive,1
+S9-12,1192,Indigofera,lespedezioides,3,9,12,Herbaceous,Semi-erect,2024-07-01,2024-09-26,87.0,2024-09-16,Alive,1
+S36-8,1193,Centrosema,brasilianum,1,36,8,Climber,Indeterminate twining,2024-06-17,2024-08-10,54.0,2024-10-07,Alive,1
+S25-39,1193,Centrosema,brasilianum,2,25,39,Climber,Indeterminate twining,2024-06-17,2024-08-20,64.0,2024-10-07,Alive,1
+S21-20,1193,Centrosema,brasilianum,3,21,20,Climber,Indeterminate twining,2024-06-17,2024-08-13,57.0,2024-10-07,Alive,1
+S34-14,1194,Desmodium,sequax,1,34,14,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-11-12,Alive,1
+S32-34,1194,Desmodium,sequax,2,32,34,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-11-12,Alive,1
+S6-2,1194,Desmodium,sequax,3,6,2,Herbaceous,Semi-erect,2024-07-01,2024-08-03,33.0,2024-11-12,Alive,1
+S14-6,1195,Centrosema,macrocarpum,1,14,6,Climber,Indeterminate twining,2024-06-17,2024-09-20,95.0,2025-01-13,Alive,1
+S8-8,1195,Centrosema,macrocarpum,2,8,8,Climber,Indeterminate twining,2024-06-17,2024-10-26,131.0,2025-01-13,Alive,1
+S27-19,1195,Centrosema,macrocarpum,3,27,19,Climber,Indeterminate twining,2024-06-17,2024-08-22,66.0,2025-01-13,Alive,1
+S11-8,1196,Crotalaria,vitellina,1,11,8,Herbaceous,Erect,2024-07-01,2024-10-01,92.0,2025-01-13,Alive,1
+S15-18,1196,Crotalaria,vitellina,2,15,18,Herbaceous,Erect,2024-07-01,2024-09-23,84.0,2025-01-13,Alive,1
+S10-20,1196,Crotalaria,vitellina,3,10,20,Herbaceous,Erect,2024-07-01,2024-09-16,77.0,2025-01-13,Alive,1
+S1-16,1197,Chamaecrista,nictitans,1,1,16,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S8-20,1197,Chamaecrista,nictitans,2,8,20,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S18-20,1197,Chamaecrista,nictitans,3,18,20,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S28-15,1198,Stylosanthes,hamata,1,28,15,Herbaceous,Semi-erect,2024-07-01,2024-09-02,63.0,2024-08-27,Alive,1
+S10-5,1198,Stylosanthes,hamata,2,10,5,Herbaceous,Semi-erect,2024-07-01,2024-08-30,60.0,2024-08-27,Alive,1
+S23-18,1198,Stylosanthes,hamata,3,23,18,Herbaceous,Semi-erect,2024-07-01,2024-08-10,40.0,2024-08-27,Alive,1
+S2-17,1199,Desmodium,sequax,1,2,17,Herbaceous,Semi-erect,2024-07-01,2024-11-23,145.0,2024-11-12,Alive,1
+S18-19,1199,Desmodium,sequax,2,18,19,Herbaceous,Semi-erect,2024-07-01,2024-11-11,133.0,2024-11-12,Alive,1
+S32-4,1199,Desmodium,sequax,3,32,4,Herbaceous,Semi-erect,2024-07-01,2024-11-13,135.0,2024-11-12,Alive,1
+S6-5,1200,Chamaecrista,rotundifolia,1,6,5,Herbaceous,Semi-erect,2024-07-01,2024-09-25,86.0,2025-01-13,Alive,1
+S11-31,1200,Chamaecrista,rotundifolia,2,11,31,Herbaceous,Semi-erect,2024-07-01,2024-09-24,85.0,2025-01-13,Alive,1
+S25-17,1200,Chamaecrista,rotundifolia,3,25,17,Herbaceous,Semi-erect,2024-07-01,2024-09-15,76.0,2025-01-13,Alive,1
+S7-17,1201,Calopogonium,mucunoides,1,7,17,Climber,Determinate twining,2024-06-17,2024-11-28,164.0,2025-03-10,Alive,1
+S2-38,1201,Calopogonium,mucunoides,2,2,38,Climber,Determinate twining,2024-06-17,2024-11-20,156.0,2025-03-10,Alive,1
+S21-24,1201,Calopogonium,mucunoides,3,21,24,Climber,Determinate twining,2024-06-17,2024-11-28,164.0,2025-03-10,Alive,1
+S31-12,1202,Canavalia,brasiliensis,1,31,12,Climber,Indeterminate twining,2024-06-17,2024-09-12,87.0,2024-11-12,Alive,1
+S25-8,1202,Canavalia,brasiliensis,2,25,8,Climber,Indeterminate twining,2024-06-17,2024-10-08,113.0,2024-11-12,Alive,1
+S34-21,1202,Canavalia,brasiliensis,3,34,21,Climber,Indeterminate twining,2024-06-17,2024-09-12,87.0,2024-11-12,Alive,1
+S2-8,1203,Clitoria,ternatea,1,2,8,Climber,Determinate twining,2024-06-17,2024-08-22,66.0,2024-09-10,Alive,1
+S10-13,1203,Clitoria,ternatea,2,10,13,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-09-10,Alive,1
+S25-24,1203,Clitoria,ternatea,3,25,24,Climber,Determinate twining,2024-06-17,2024-08-13,57.0,2024-09-10,Alive,1
+S30-8,1204,Centrosema,molle,1,30,8,Climber,Indeterminate twining,2024-06-17,2024-11-22,158.0,2025-01-13,Alive,1
+S16-25,1204,Centrosema,molle,2,16,25,Climber,Indeterminate twining,2024-06-17,2024-11-29,165.0,2025-01-13,Alive,1
+S7-19,1204,Centrosema,molle,3,7,19,Climber,Indeterminate twining,2024-06-17,2024-11-21,157.0,2025-01-13,Alive,1
+S26-22,1205,Stylosanthes,hamata,1,26,22,Herbaceous,Semi-erect,2024-07-01,2024-08-31,61.0,2024-08-27,Alive,1
+S36-5,1205,Stylosanthes,hamata,2,36,5,Herbaceous,Semi-erect,2024-07-01,2024-08-16,46.0,2024-08-27,Alive,1
+S20-7,1205,Stylosanthes,hamata,3,20,7,Herbaceous,Semi-erect,2024-07-01,2024-08-06,36.0,2024-08-27,Alive,1
+S12-8,1206,Clitoria,ternatea,1,12,8,Climber,Determinate twining,2024-06-17,2024-08-04,48.0,2024-09-16,Alive,1
+S13-10,1206,Clitoria,ternatea,2,13,10,Climber,Determinate twining,2024-06-17,2024-09-25,100.0,2024-09-16,Alive,1
+S13-27,1206,Clitoria,ternatea,3,13,27,Climber,Determinate twining,2024-06-17,2024-08-28,72.0,2024-09-16,Alive,1
+S12-12,1207,Centrosema,molle,1,12,12,Climber,Determinate twining,2024-06-17,2024-12-10,176.0,2025-01-13,Alive,1
+S11-29,1207,Centrosema,molle,2,11,29,Climber,Determinate twining,2024-06-17,2024-12-18,184.0,2025-01-13,Alive,1
+S19-26,1207,Centrosema,molle,3,19,26,Climber,Determinate twining,2024-06-17,2024-11-26,162.0,2025-01-13,Alive,1
+S24-13,1208,Canavalia,sp.,1,24,13,Climber,Indeterminate twining,2024-06-17,2024-10-21,126.0,2024-09-16,Alive,1
+S17-5,1208,Canavalia,sp.,2,17,5,Climber,Indeterminate twining,2024-06-17,2024-09-17,92.0,2024-09-16,Alive,1
+S7-4,1208,Canavalia,sp.,3,7,4,Climber,Indeterminate twining,2024-06-17,2024-10-16,121.0,2024-09-16,Alive,1
+S21-6,1209,Chamaecrista,rotundifolia,1,21,6,Herbaceous,Semi-erect,2024-07-01,2024-08-29,59.0,2024-09-04,Alive,1
+S21-34,1209,Chamaecrista,rotundifolia,2,21,34,Herbaceous,Semi-erect,2024-07-01,2024-09-23,84.0,2024-09-04,Alive,1
+S11-3,1209,Chamaecrista,rotundifolia,3,11,3,Herbaceous,Semi-erect,2024-07-01,2024-09-27,88.0,2024-09-04,Alive,1
+S36-11,1210,Calopogonium,mucunoides,1,36,11,Climber,Determinate twining,2024-06-17,2024-12-20,186.0,2025-03-10,Alive,1
+S5-11,1210,Calopogonium,mucunoides,2,5,11,Climber,Determinate twining,2024-06-17,2024-12-14,180.0,2025-03-10,Alive,1
+S12-17,1210,Calopogonium,mucunoides,3,12,17,Climber,Determinate twining,2024-06-17,2024-12-05,171.0,2025-03-10,Alive,1
+S4-14,1211,Alysicarpus,rugosus,1,4,14,Herbaceous,Semi-erect,2024-07-01,2024-09-12,73.0,2024-09-16,Alive,1
+S15-9,1211,Alysicarpus,rugosus,2,15,9,Herbaceous,Semi-erect,2024-07-01,2024-08-16,46.0,2024-09-16,Alive,1
+S27-1,1211,Alysicarpus,rugosus,3,27,1,Herbaceous,Semi-erect,2024-07-01,2024-09-08,69.0,2024-09-16,Alive,1
+S29-11,1212,Indigofera,suffruticosa,1,29,11,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-16,Alive,1
+S18-18,1212,Indigofera,suffruticosa,2,18,18,Herbaceous,Semi-erect,2024-07-01,2024-08-20,50.0,2024-09-16,Alive,1
+S26-13,1212,Indigofera,suffruticosa,3,26,13,Herbaceous,Semi-erect,2024-07-01,2024-08-09,39.0,2024-09-16,Alive,1
+S29-39,1213,Chamaecrista,nictitans,1,29,39,Herbaceous,Erect,2024-07-01,2024-07-31,30.0,2024-08-27,Alive,1
+S36-14,1213,Chamaecrista,nictitans,2,36,14,Herbaceous,Erect,2024-07-01,2024-08-13,43.0,2024-08-27,Alive,1
+S19-12,1213,Chamaecrista,nictitans,3,19,12,Herbaceous,Erect,2024-07-01,2024-08-27,57.0,2024-08-27,Alive,1
+S19-14,1214,Clitoria,ternatea,1,19,14,Climber,Determinate twining,2024-06-17,2024-08-10,54.0,2024-09-04,Alive,1
+S24-7,1214,Clitoria,ternatea,2,24,7,Climber,Determinate twining,2024-06-17,2024-07-28,41.0,2024-09-04,Alive,1
+S20-13,1214,Clitoria,ternatea,3,20,13,Climber,Determinate twining,2024-06-17,2024-07-17,30.0,2024-09-04,Alive,1
+S7-9,1215,Galactia,striata,1,7,9,Climber,Semi-erect,2024-06-17,2024-10-10,115.0,2025-03-10,Alive,1
+S6-7,1215,Galactia,striata,2,6,7,Climber,Semi-erect,2024-06-17,2024-10-14,119.0,2025-03-10,Alive,1
+S25-6,1215,Galactia,striata,3,25,6,Climber,Semi-erect,2024-06-17,2024-10-23,128.0,2025-03-10,Alive,1
+S24-21,1216,Clitoria,ternatea,1,24,21,Climber,Determinate twining,2024-06-17,2024-08-14,58.0,2024-09-16,Alive,1
+S1-9,1216,Clitoria,ternatea,2,1,9,Climber,Determinate twining,2024-06-17,2024-07-25,38.0,2024-09-16,Alive,1
+S4-16,1216,Clitoria,ternatea,3,4,16,Climber,Determinate twining,2024-06-17,2024-08-30,74.0,2024-09-16,Alive,1
+S5-3,1217,Desmodium,strigillosum,1,5,3,Herbaceous,Prostrate,2024-07-01,2024-10-13,104.0,2025-01-13,Alive,1
+S28-22,1217,Desmodium,strigillosum,2,28,22,Herbaceous,Prostrate,2024-07-01,2024-10-17,108.0,2025-01-13,Alive,1
+S15-11,1217,Desmodium,strigillosum,3,15,11,Herbaceous,Prostrate,2024-07-01,2024-10-18,109.0,2025-01-13,Alive,1
+S6-9,1218,Desmodium,incanum,1,6,9,Herbaceous,Semi-erect,2024-07-01,2024-09-03,64.0,2024-09-04,Alive,1
+S22-13,1218,Desmodium,incanum,2,22,13,Herbaceous,Semi-erect,2024-07-01,2024-08-20,50.0,2024-09-04,Alive,1
+S18-2,1218,Desmodium,incanum,3,18,2,Herbaceous,Semi-erect,2024-07-01,2024-09-01,62.0,2024-09-04,Alive,1
+S32-25,1219,Centrosema,molle,1,32,25,Climber,Indeterminate twining,2024-06-17,2024-09-30,105.0,2025-01-13,Alive,1
+S23-14,1219,Centrosema,molle,2,23,14,Climber,Indeterminate twining,2024-06-17,2024-10-05,110.0,2025-01-13,Alive,1
+S18-9,1219,Centrosema,molle,3,18,9,Climber,Indeterminate twining,2024-06-17,2024-09-23,98.0,2025-01-13,Alive,1
+S29-10,1220,Centrosema,macrocarpum,1,29,10,Climber,Indeterminate twining,2024-06-17,2024-09-24,99.0,2024-11-12,Alive,1
+S13-20,1220,Centrosema,macrocarpum,2,13,20,Climber,Indeterminate twining,2024-06-17,2024-10-09,114.0,2024-11-12,Alive,1
+S5-6,1220,Centrosema,macrocarpum,3,5,6,Climber,Indeterminate twining,2024-06-17,2024-10-11,116.0,2024-11-12,Alive,1
+S27-2,1221,Centrosema,acutifolium,1,27,2,Climber,Indeterminate twining,2024-06-17,2024-09-11,86.0,2024-11-12,Alive,1
+S23-20,1221,Centrosema,acutifolium,2,23,20,Climber,Indeterminate twining,2024-06-17,2024-09-08,83.0,2024-11-12,Alive,1
+S7-21,1221,Centrosema,acutifolium,3,7,21,Climber,Indeterminate twining,2024-06-17,2024-08-29,73.0,2024-11-12,Alive,1
+S22-21,1222,Dioclea,virgata,1,22,21,Climber,Determinate twining,2024-06-17,2025-01-07,204.0,2025-03-10,Alive,1
+S25-12,1222,Dioclea,virgata,2,25,12,Climber,,2024-06-17,,,2025-03-10,Dead,0
+S13-8,1222,Dioclea,virgata,3,13,8,Climber,Determinate twining,2024-06-17,2025-01-09,206.0,2025-03-10,Alive,1
+S1-3,1223,Crotalaria,paulina,1,1,3,Herbaceous,Semi-erect,2024-07-01,2024-09-20,81.0,2024-11-12,Alive,1
+S4-12,1223,Crotalaria,paulina,2,4,12,Herbaceous,Semi-erect,2024-07-01,2024-09-20,81.0,2024-11-12,Alive,1
+S10-8,1223,Crotalaria,paulina,3,10,8,Herbaceous,Semi-erect,2024-07-01,2024-08-14,44.0,2024-11-12,Alive,1
+S18-12,1224,Canavalia,sp.,1,18,12,Climber,Indeterminate twining,2024-06-17,2024-09-05,80.0,2024-09-16,Alive,1
+S13-4,1224,Canavalia,sp.,2,13,4,Climber,Indeterminate twining,2024-06-17,2024-10-08,113.0,2024-09-16,Alive,1
+S14-5,1224,Canavalia,sp.,3,14,5,Climber,Indeterminate twining,2024-06-17,2024-08-30,74.0,2024-09-16,Alive,1
+S5-39,1225,Desmodium,heterocarpon,1,5,39,Herbaceous,Creeping,2024-07-01,2024-08-30,60.0,2025-01-13,Alive,1
+S23-7,1225,Desmodium,heterocarpon,2,23,7,Herbaceous,Creeping,2024-07-01,2024-08-26,56.0,2025-01-13,Alive,1
+S15-22,1225,Desmodium,heterocarpon,3,15,22,Herbaceous,Creeping,2024-07-01,2024-09-11,72.0,2025-01-13,Alive,1
+S16-3,1226,Dioclea,virgata,1,16,3,Climber,Determinate twining,2024-06-17,2025-01-06,203.0,2025-03-10,Alive,1
+S22-7,1226,Dioclea,virgata,2,22,7,Climber,Determinate twining,2024-06-17,2025-01-07,204.0,2025-03-10,Alive,1
+S33-20,1226,Dioclea,virgata,3,33,20,Climber,Determinate twining,2024-06-17,2025-01-25,222.0,2025-03-10,Alive,1
+S21-10,1227,Canavalia,brasiliensis,1,21,10,Climber,Determinate twining,2024-06-17,2024-10-06,111.0,2025-01-13,Alive,1
+S2-13,1227,Canavalia,brasiliensis,2,2,13,Climber,Determinate twining,2024-06-17,2024-10-20,125.0,2025-01-13,Alive,1
+S16-15,1227,Canavalia,brasiliensis,3,16,15,Climber,Determinate twining,2024-06-17,2024-10-29,134.0,2025-01-13,Alive,1
+S29-25,1228,Alysicarpus,rugosus,1,29,25,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S29-2,1228,Alysicarpus,rugosus,2,29,2,Herbaceous,Prostrate,2024-07-01,2024-08-27,57.0,2024-09-10,Alive,1
+S16-4,1228,Alysicarpus,rugosus,3,16,4,Herbaceous,Prostrate,2024-07-01,2024-07-31,30.0,2024-09-10,Alive,1
+S18-7,1229,Crotalaria,pallida,1,18,7,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S4-6,1229,Crotalaria,pallida,2,4,6,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S32-26,1229,Crotalaria,pallida,3,32,26,Herbaceous,Semi-erect,2024-07-01,2024-07-31,30.0,2024-09-04,Alive,1
+S28-6,1230,Chamaecrista,rotundifolia,1,28,6,Herbaceous,Creeping,2024-07-01,2024-09-10,71.0,2025-01-13,Alive,1
+S26-15,1230,Chamaecrista,rotundifolia,2,26,15,Herbaceous,Creeping,2024-07-01,2024-08-19,49.0,2025-01-13,Alive,1
+S18-22,1230,Chamaecrista,rotundifolia,3,18,22,Herbaceous,Creeping,2024-07-01,2024-08-19,49.0,2025-01-13,Alive,1
+S35-7,1231,Desmanthus,pernambucanus,1,35,7,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S35-9,1231,Desmanthus,pernambucanus,2,35,9,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
+S6-17,1231,Desmanthus,pernambucanus,3,6,17,Shrub,Semi-erect,2024-06-24,2024-07-24,30.0,2024-08-27,Alive,1
