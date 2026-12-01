@@ -13,7 +13,6 @@ dos maneras y las compara:
 | `41_clasificacion_supervisada_genero.py` | ¿Un clasificador entrenado con género lo predice en accesiones que no vio? | como etiqueta de entrenamiento |
 | `42_comparacion_final_genero.py` | ¿Cómo se comparan todos los métodos y enfoques? | — (lee 40 y 41) |
 | `43_robustez_agrupamiento.py` | ¿Son estables los clústeres y la alineación taxonómica? ¿Reflejan la fecha de vuelo? | solo para evaluar la persistencia |
-| `44_gini_vs_entropia.py` | ¿Cambia el Random Forest si se usa Gini o entropía? | como etiqueta (género) y para los clústeres |
 | `56_linea_base_logistica.py` | ¿Rinden PLS-DA y RF más que una logística multinomial tradicional? | como etiqueta |
 | `57_fuentes_variacion.py` | ¿Cuánto de la señal y del acierto se debe al momento, la fenología, el grupo funcional, la tribu y el genotipo? | como factor a descomponer y como etiqueta |
 | `58_sensibilidad_clasificacion.py` | ¿Cuánto cambia el acierto si se corrige o se aísla cada fuente de variación? | como etiqueta |
@@ -22,6 +21,8 @@ dos maneras y las compara:
 | `61_metricas_por_conjunto.py` | ¿Cuánto aciertan los modelos en entrenamiento, validación y prueba? | como etiqueta |
 | `62_figuras_articulo.py` | Figuras del artículo (Fig. 2-7 y S1-S3) en inglés y Times New Roman, desde los CSV ya guardados | — |
 | `55_filogenia_vs_espectro.py` | ¿La distancia espectral entre géneros sigue la distancia filogenética? ¿Los errores caen entre parientes? | para calcular centroides y evaluar errores (lee 40 y 41) |
+| `63_montecarlo_convergencia.py` | ¿El acierto depende de la partición? ¿Puede el pipeline completo producirlo por azar (permutación de etiquetas)? | como etiqueta (real y permutada) |
+| `66_analisis_revision.py` | ¿Se mantiene el acierto con especies no vistas (CV agrupada por especie) y con los filtros UAS dentro del fold? VIP, log(1/R), desfase, Tablas 2 y S3 | como etiqueta |
 
 ## Requisitos
 
@@ -37,7 +38,6 @@ python scripts/40_clasificacion_no_supervisada_genero.py   # ~1 min
 python scripts/41_clasificacion_supervisada_genero.py      # ~2 min (validación cruzada anidada)
 python scripts/42_comparacion_final_genero.py              # requiere 40 y 41
 python scripts/43_robustez_agrupamiento.py                 # ~4 min (bootstrap de 500 iteraciones)
-python scripts/44_gini_vs_entropia.py                      # ~1 min
 python scripts/55_filogenia_vs_espectro.py                 # ~1 min; requiere 40 y 41 (--reconstruir recalcula D_filo)
 python scripts/56_linea_base_logistica.py                  # ~3 min; requiere 41 (logística multinomial de referencia)
 python scripts/57_fuentes_variacion.py                     # ~7 min; requiere 41 y 56 (--partes C corre solo el GAM)
@@ -46,6 +46,9 @@ python scripts/59_correccion_lote_fecha.py                 # < 1 min (agrupamien
 python scripts/60_preprocesamiento_nirs.py                 # ~2 min (SNV y derivada de Savitzky-Golay)
 python scripts/61_metricas_por_conjunto.py                 # ~1 min (entrenamiento / validación / prueba)
 python scripts/62_figuras_articulo.py                      # < 1 min (figuras del artículo; --idioma es para la tesis)
+python scripts/63_montecarlo_convergencia.py              # ~2 h con 10 núcleos (100 particiones + 100 permutaciones)
+python scripts/66_analisis_revision.py cv                 # ~1 h con 5 núcleos (CV por género vs. por especie, 10 particiones)
+python scripts/66_analisis_revision.py complementos       # ~5 min; requiere 41 y 56
 python -m unittest discover -s tests -v              # pruebas del paquete
 ```
 
@@ -94,9 +97,6 @@ Todas las salidas van a `results/` (no versionada). Solo entran las accesiones d
 | 43 | `resumen_robustez.csv` | ARI bootstrap (mediana, cuartiles, IC 95 %), silueta negativa, atípicos y asociación con la fecha de vuelo |
 | 43 | `estabilidad_bootstrap_ari.csv`, `persistencia_generos_enriquecidos.csv`, `silueta_y_atipicos_por_accesion.csv`, `contingencia_cluster_fecha.csv` | Detalle |
 | 43 | `robustez`, `cluster_vs_fecha` (png/pdf) | Figuras |
-| 44 | `comparacion_rankings.csv`, `importancias_por_variable.csv`, `top_variables.csv` | Gini vs. entropía en la importancia de variables |
-| 44 | `acierto_cluster_por_criterio.csv`, `acierto_genero_por_criterio.csv` | Acierto con cada criterio |
-| 44 | `gini_vs_entropia` (png/pdf) | Figura |
 | 55 | `mantel.csv` | Mantel (Spearman) D_filo vs. D_espectral por enfoque, simple y parcial por fecha de vuelo; conjuntos `min3` y `todos` |
 | 55 | `pares_generos.csv`, `distancia_filogenetica_generos.csv` | Cada par de géneros con D_filo (Ma), D_espectral, diferencia de fecha y si comparten tribu/subfamilia |
 | 55 | `contraste_tribu.csv`, `comparacion_focal.csv` | Distancia espectral dentro vs. fuera de cada tribu/subfamilia (permutación); Desmodium–Tadehagi–Uraria vs. Bauhinia y Crotalaria (los géneros focales que estén en los datos) |
@@ -115,6 +115,10 @@ Todas las salidas van a `results/` (no versionada). Solo entran las accesiones d
 | 58 | `escenarios_sensibilidad.csv`, `tabla_articulo.csv`, `predicciones_escenarios.csv`, `sensibilidad` (png/pdf) | Acierto de logística y PLS-DA en cada escenario (corrección por cada fuente, respuesta tribu / grupo funcional, genotipo) y Δ frente a la base |
 | 59 | `correccion_lote_fecha.csv`, `correccion_lote_fecha` (png/pdf) | Agrupamiento sin corregir y corregido por lote (ajuste de ubicación y escala por fecha, base de ComBat): k*, índices internos, ARI/NMI con el género, pares Fisher, asignación 1 a 1 con permutación y V de Cramér con la fecha |
 | 60 | `preprocesamiento_nirs.csv`, `preprocesamiento_nirs` (png/pdf) | NIRS crudo, SNV, 1.ª derivada SG (17 nm, grado 2) y SNV + derivada: agrupamiento (silueta, NMI) y clasificación (PLS-DA y logística, CV anidada) |
+| 63 | `63_montecarlo_iteraciones.csv`, `63_montecarlo_convergencia.csv`, `63_montecarlo_distribucion` (png/pdf) | Acierto en 100 particiones distintas y con los géneros permutados (y-randomization); p = (1 + #nulo ≥ observado) / (R + 1) |
+| 66 | `66_cv_resumen.csv`, `66_cv_tabla.csv`, `66_cv_predicciones.csv`, `66_acierto_por_genero_nirs.csv` | Acierto con folds estratificados por género frente a agrupados por especie, con los filtros UAS globales o ajustados dentro del fold |
+| 66 | `66_vip_plsda_nirs.csv`, `66_vip_rangos.csv`, `66_nirs_log1R.csv`, `66_acierto_vs_desfase.csv` | VIP por longitud de onda, NIRS en log(1/R) y acierto frente al desfase vuelo-muestreo |
+| 66 | `66_tabla_2_uas_vs_rasgos.csv`, `66_tabla_S3_uas_vs_rasgos.csv`, `66_accesiones_a_verificar.csv` | Spearman (FDR) entre las variables UAS retenidas por el VIF y los rasgos de campo; accesiones con género predicho distinto del registrado |
 | 61 | `metricas_por_conjunto_por_fold.csv`, `metricas_prueba_agrupada.csv`, `resumen_por_conjunto.csv`, `metricas_por_conjunto.xlsx`, `acierto_por_conjunto` (png/pdf) | Acierto, acierto balanceado, F1, precisión, exhaustividad, kappa y MCC en entrenamiento (80 %), validación (16 % × 5) y prueba (20 %) |
 
 La distancia filogenética sale del megaárbol fechado de Smith & Brown (2018, *Am. J. Bot.* 105: 302-314; ALLMB v0.1,

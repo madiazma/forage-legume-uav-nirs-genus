@@ -495,42 +495,6 @@ def figura_cluster_fecha(contingencias: dict[str, tuple[pd.DataFrame, float]], r
         guardar_figura(fig, ruta_base)
 
 
-def figura_gini_vs_entropia(importancias: dict[str, pd.DataFrame], rankings: pd.DataFrame, ruta_base: Path) -> None:
-    """Importancia de cada variable con el criterio de Gini (x) frente a la de entropía (y), por enfoque, en escala
-    logarítmica. Sobre la diagonal punteada ambos criterios darían la misma importancia; se rotulan las 3 variables
-    más importantes. Se indica la correlación de Spearman y cuántas variables comparten el top-N."""
-    with plt.rc_context(_RC):
-        fig, ejes = plt.subplots(1, len(config.ENFOQUES), figsize=(13.4, 4.9))
-        for ax, enfoque in zip(ejes, config.ENFOQUES):
-            tabla = importancias[enfoque.clave]
-            x, y = tabla["gini"], tabla["entropy"]
-            valido = (x > 0) & (y > 0)
-            ax.scatter(x[valido], y[valido], s=14, color=enfoque.color, marker=enfoque.marcador, alpha=0.55,
-                       linewidths=0, zorder=2)
-            limites = [min(x[valido].min(), y[valido].min()) * 0.7, max(x.max(), y.max()) * 1.4]
-            ax.plot(limites, limites, color="#8a8a85", linestyle="--", linewidth=0.9, zorder=1)
-            ax.set_xscale("log")
-            ax.set_yscale("log")
-            ax.set_xlim(limites)
-            ax.set_ylim(limites)
-            ax.set_aspect("equal", adjustable="box")
-            for i, nombre in enumerate((x + y).nlargest(3).index):     # etiquetas escalonadas para que no se encimen
-                etiqueta = f"{nombre} nm" if str(nombre).isdigit() else str(nombre)
-                ax.annotate(etiqueta, (x[nombre], y[nombre]), xytext=(-62 - 4 * i, 12 - 15 * i), textcoords="offset points",
-                            fontsize=7.5, color=TINTA, arrowprops={"arrowstyle": "-", "color": "#8a8a85", "lw": 0.6})
-            r = rankings[rankings["enfoque"] == enfoque.clave].iloc[0]
-            ax.set_title(f"{enfoque.nombre_corto} ({int(r['n_variables'])} variables)\n"
-                         f"Spearman = {r['spearman']:.3f}; {int(r['n_comunes_top'])}/{int(r['top_n'])} variables "
-                         f"comunes en el top {int(r['top_n'])}", loc="left", fontsize=9, color=TINTA)
-            ax.set_xlabel("Importancia con Gini", color=TINTA_2)
-            ax.set_ylabel("Importancia con entropía", color=TINTA_2)
-            ax.grid(color=COLOR_GRILLA, linewidth=0.5, zorder=0)
-            ax.set_axisbelow(True)
-            _estilizar_ejes(ax)
-        fig.tight_layout()
-        guardar_figura(fig, ruta_base)
-
-
 def figura_filogenia_vs_espectro(pares: pd.DataFrame, mantel: pd.DataFrame, errores: pd.DataFrame, conjunto: str,
                                  ruta_base: Path) -> None:
     """Arriba, un panel por enfoque: distancia filogenética (x, Ma) frente a distancia espectral entre centroides de

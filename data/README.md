@@ -47,7 +47,7 @@ variable `TESIS_DRON_DATOS`); `scripts/00_datos_sinteticos.py exportar` writes t
 
 ### `uav_parcela_vuelo.csv` — one row per plot × flight
 
-`plot_no`, `fecha_vuelo` (YYYY-MM-DD) and 101 variables from the DJI Mavic 3M orthomosaics and the canopy height
+`plot_no`, `fecha_vuelo` (YYYY-MM-DD) and 101 variables from the DJI Phantom 4 Multispectral (P4M) orthomosaics and the canopy height
 model. For each of eight indices (NDVI, NDRE, GNDVI, NDREI, ExG, ExR, ExGR, MGRVI): the index value, first-order
 statistics within the plot (`_media`, `_desv_std`, `_skewness`, `_kurtosis`) and GLCM texture (`_contraste`,
 `_disimilaridad`, `_homogeneidad`, `_energia`, `_correlacion`, `_asm`, `_entropia`); plus `altura_dosel`, `fvc`

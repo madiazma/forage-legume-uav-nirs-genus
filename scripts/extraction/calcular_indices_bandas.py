@@ -1,7 +1,7 @@
 """
-Índices espectrales y ópticos (Tabla 3) a partir de bandas DJI Mavic Multispectral
-======================================================================================
-Orden de bandas asumido en los ortomosaicos O3Multi (estándar DJI Mavic 3M):
+Índices espectrales y ópticos a partir de las bandas del DJI Phantom 4 Multispectral (P4M)
+==========================================================================================
+Orden de bandas asumido en los ortomosaicos O3Multi (DJI Phantom 4 Multispectral: B 450, G 560, R 650, RE 730, NIR 840 nm):
     banda 1 = Blue
     banda 2 = Green
     banda 3 = Red

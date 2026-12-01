@@ -13,7 +13,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from analisis_genero import criterio_rf, metricas, modelos, robustez  # noqa: E402
+from analisis_genero import metricas, modelos, robustez  # noqa: E402
 
 
 def datos_con_clases(n_clases: int = 8, por_clase: int = 15, n_variables: int = 30, senal: float = 0.0,
@@ -173,26 +173,6 @@ class PruebasRobustez(unittest.TestCase):
         self.assertGreater(metricas_fecha["cramers_v"], 0.95)
         self.assertAlmostEqual(metricas_fecha["ari_cluster_fecha"], 1.0)
         self.assertEqual(tabla.shape, (2, 2))
-
-
-class PruebasCriterioRF(unittest.TestCase):
-    def test_ambos_criterios_ubican_la_variable_informativa_y_sus_rankings_coinciden(self):
-        generador = np.random.default_rng(0)
-        X = generador.normal(size=(200, 8))
-        y = (X[:, 0] > 0).astype(int)
-        nombres = [f"v{i}" for i in range(8)]
-        imp = {c: criterio_rf.importancias(X, y, nombres, c, n_arboles=100) for c in criterio_rf.CRITERIOS}
-        for criterio in criterio_rf.CRITERIOS:
-            self.assertEqual(imp[criterio].idxmax(), "v0")
-        comparacion = criterio_rf.comparar_rankings(imp["gini"], imp["entropy"], top_n=3)
-        self.assertGreater(comparacion["spearman"], 0.5)
-        self.assertGreaterEqual(comparacion["n_comunes_top"], 2)
-
-    def test_random_forest_acepta_ambos_criterios(self):
-        X, y = datos_con_clases(senal=6.0)
-        for criterio in criterio_rf.CRITERIOS:
-            resultado = modelos.validacion_cruzada_rf([X], y, n_arboles=30, criterio=criterio)
-            self.assertGreater(np.mean(resultado.predicho == y), 0.8)
 
 
 if __name__ == "__main__":

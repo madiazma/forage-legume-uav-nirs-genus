@@ -21,7 +21,7 @@ Fig. S2    57_gam_acierto                      GAM del acierto
 Fig. S3    55_matriz_confusion_plsda / _rf     Matrices de confusión, tres enfoques
 =========  ==================================  ===================================================
 
-Uso:  python 62_figuras_articulo.py            (o ``figuras_articulo.ejecutar()`` desde el notebook)
+Uso:  python 62_figuras_articulo.py            (o ``figuras_articulo.ejecutar()`` desde Python)
 """
 
 from __future__ import annotations
