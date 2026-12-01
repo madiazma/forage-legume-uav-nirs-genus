@@ -2,9 +2,9 @@
 
 Analysis code for:
 
-> Diaz Manjarres, M. A., González Guzmán, J. J., & Ramírez Gil, J. G. *Phenotypic structure captured by UAV
-> multispectral and field NIRS only partially aligns with taxonomic identity in a tropical forage legume
-> collection.* (manuscript submitted to *The Plant Phenome Journal*).
+> Diaz Manjarres, M. A., González Guzmán, J. J., Marín, A., Arango, J., Wenzl, P., Peñafiel, J., & Ramírez Gil, J. G.
+> *Phenotypic structure captured by UAV multispectral and field NIRS only partially aligns with taxonomic identity in a
+> tropical forage legume collection.* (manuscript submitted to *The Plant Phenome Journal*).
 
 This work is Specific Objective 1 of an MSc thesis at the Universidad Nacional de Colombia (Bogotá) in collaboration
 with the International Center for Tropical Agriculture (CIAT), within the *Low-Methane Forages* project.
