@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Genus classification of tropical forage legumes from UAV multispectral imagery and field NIRS"
-version: 2.1.0
+version: 2.2.0
 date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/madiazma/forage-legume-uav-nirs-genus"

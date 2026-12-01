@@ -9,7 +9,7 @@ to end, plus the genus-level phylogenetic distances.
 
 Simulated collection: 231 accessions of the 15 genera with ≥ 5 accessions (same number of accessions per genus as
 the article), three plots per accession (693 plots) and eight UAV flights (Jun–Dec 2024). Generated with
-`scripts/00_datos_sinteticos.py sintetizar` (seed 2024) from a model fitted to the original data:
+`scripts/00_synthetic_data.py synthesize` (seed 2024) from a model fitted to the original data:
 
 - **Design.** Each synthetic accession takes the plant type, growth habit, species and sampling date of a randomly
   chosen original accession of the same genus; sowing date follows the plant type (three sowing dates); days to 50 %
@@ -22,54 +22,54 @@ the article), three plots per accession (693 plots) and eight UAV flights (Jun�
   plot deviation (between-replicate covariance). Values are clipped to the original range and missing values occur at
   the original rate per flight and variable.
 
-Identifiers (`accesion` 1001–1231, `plot_no` `S<row>-<cell>`) are new. No synthetic spectrum or UAV record is closer
+Identifiers (`accession` 1001–1231, `plot_no` `S<row>-<cell>`) are new. No synthetic spectrum or UAV record is closer
 to an original one than the original records are to each other (nearest-neighbour check on standardized data).
 Because the data are simulated, results differ somewhat from the article.
 
 The analysis reads three tables. Any folder with the same three files and columns can be used instead (environment
-variable `TESIS_DRON_DATOS`); `scripts/00_datos_sinteticos.py exportar` writes the original CIAT files in this format.
+variable `THESIS_DRONE_DATA`); `scripts/00_synthetic_data.py export` writes the original CIAT files in this format.
 
-### `parcelas.csv` — one row per plot
+### `plots.csv` — one row per plot
 
 | Column | Content |
 |---|---|
 | `plot_no` | plot identifier |
-| `accesion` | accession identifier (integer) |
-| `genero`, `especie` | genus and specific epithet |
-| `replica`, `surco`, `celda` | replicate (1–3) and position in the field (row × cell) |
-| `tipo_planta` | plant type recorded in the field: `Climber`, `Shrub`, `Herbaceous` |
-| `habito` | growth habit (`Erect`, `Semi-erect`, `Creeping`, `Prostrate`, `Determinate twining`, `Indeterminate twining`) |
-| `fecha_siembra` | sowing date |
-| `fecha_floracion`, `dias_floracion` | date and days from sowing to 50 % flowering |
-| `fecha_muestreo` | sampling date (field NIRS) |
-| `estado` | plot condition at sampling: `Alive` / `Dead` |
-| `muestra_nirs` | 1 if the plot contributed to the accession's NIRS sample |
+| `accession` | accession identifier (integer) |
+| `genus`, `species` | genus and specific epithet |
+| `replicate`, `field_row`, `cell` | replicate (1–3) and position in the field (row × cell) |
+| `plant_type` | plant type recorded in the field: `Climber`, `Shrub`, `Herbaceous` |
+| `habit` | growth habit (`Erect`, `Semi-erect`, `Creeping`, `Prostrate`, `Determinate twining`, `Indeterminate twining`) |
+| `sowing_date` | sowing date |
+| `flowering_date`, `days_to_flowering` | date and days from sowing to 50 % flowering |
+| `sampling_date` | sampling date (field NIRS) |
+| `status` | plot condition at sampling: `Alive` / `Dead` |
+| `nirs_sample` | 1 if the plot contributed to the accession's NIRS sample |
 
-### `uav_parcela_vuelo.csv` — one row per plot × flight
+### `uav_plot_flight.csv` — one row per plot × flight
 
-`plot_no`, `fecha_vuelo` (YYYY-MM-DD) and 101 variables from the DJI Phantom 4 Multispectral (P4M) orthomosaics and the canopy height
+`plot_no`, `flight_date` (YYYY-MM-DD) and 101 variables from the DJI Phantom 4 Multispectral (P4M) orthomosaics and the canopy height
 model. For each of eight indices (NDVI, NDRE, GNDVI, NDREI, ExG, ExR, ExGR, MGRVI): the index value, first-order
-statistics within the plot (`_media`, `_desv_std`, `_skewness`, `_kurtosis`) and GLCM texture (`_contraste`,
-`_disimilaridad`, `_homogeneidad`, `_energia`, `_correlacion`, `_asm`, `_entropia`); plus `altura_dosel`, `fvc`
-(fractional vegetation cover), `rugosidad_dosel`, `lai_estimado` and `volumen_dosel`. The original variables were
-extracted with `scripts/extraction/05_pipeline_completo_extraccion.py`.
+statistics within the plot (`_mean`, `_std`, `_skewness`, `_kurtosis`) and GLCM texture (`_contrast`,
+`_dissimilarity`, `_homogeneity`, `_energy`, `_correlation`, `_asm`, `_entropy`); plus `canopy_height`, `fvc`
+(fractional vegetation cover), `canopy_roughness`, `estimated_lai` and `canopy_volume`. The original variables were
+extracted with `scripts/extraction/05_full_pipeline_extraction.py`.
 
-### `nirs_accesion.csv` — one row per accession
+### `nirs_accession.csv` — one row per accession
 
-`accesion`, `genero`, `especie`, `n_replicas_nirs` (plots in the composite sample) and reflectance at 350–2500 nm in
+`accession`, `genus`, `species`, `n_replicates_nirs` (plots in the composite sample) and reflectance at 350–2500 nm in
 1 nm steps (columns `350` … `2500`). The original spectra (ASD QualitySpec Trek, absorbance) were converted to
-reflectance and averaged with `scripts/extraction/08_procesar_nirs.py`.
+reflectance and averaged with `scripts/extraction/08_process_nirs.py`.
 
 ## `phylogeny/`
 
 | File | Content |
 |---|---|
-| `distancia_filogenetica_generos_ALLMB.csv` | Genus × genus phylogenetic distance (Ma): median patristic distance between species of each pair of genera (up to 50 species per genus). |
-| `distancia_filogenetica_generos_ALLMB_muestreo.csv` | Number of species of each genus found in the tree and used for the distances. |
+| `phylogenetic_distance_genera_ALLMB.csv` | Genus × genus phylogenetic distance (Ma): median patristic distance between species of each pair of genera (up to 50 species per genus). |
+| `phylogenetic_distance_genera_ALLMB_sampling.csv` | Number of species of each genus found in the tree and used for the distances. |
 
 Both were computed from the dated seed-plant megatree ALLMB v0.1 (Smith & Brown 2018, *Am. J. Bot.* 105: 302–314).
 To recompute them, download the ALLMB tree (v0.1) from https://github.com/FePhyFoFum/big_seed_plant_trees/releases, save it
-as `data/phylogeny/ALLMB_SmithBrown2018_v0.1.tre` and run `filogenia.ejecutar(reconstruir=True)`.
+as `data/phylogeny/ALLMB_SmithBrown2018_v0.1.tre` and run `phylogeny.execute(rebuild=True)`.
 
 ## Not included
 

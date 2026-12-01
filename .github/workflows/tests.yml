@@ -17,4 +17,4 @@ jobs:
       - name: Unit tests
         run: python -m unittest discover -s tests -v
       - name: Smoke test on the synthetic data (pipeline 40)
-        run: python scripts/40_clasificacion_no_supervisada_genero.py
+        run: python scripts/40_unsupervised_classification_genus.py
